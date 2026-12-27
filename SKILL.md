@@ -55,3 +55,6 @@ Fuentes Lilita One y Fredoka (licencia OFL).
 Sin registro, recargas, apuestas ni premios: se puede promocionar en el canal. No enlazar desde él a sitios de juego con dinero real.
 Probar: `node juego/prueba.mjs`. Armar: `node juego/arma.mjs CARPETA ludo-de-papel.netlify.app` y publicar esa carpeta en Netlify (sitio ed70377b-8f98-4edf-b976-5b9c65527deb).
 Objetos para shorts: `ludo`, `dado`, `direccion` (dos trozos de la dirección).
+
+## Repositorio
+https://github.com/sukineitor/canal-youtube. Trátalo siempre como público: nada de claves, montos, notas privadas ni datos de clientes.
