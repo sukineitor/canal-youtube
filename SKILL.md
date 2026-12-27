@@ -51,6 +51,8 @@ Cada pieza se guarda por clave: usa claves únicas o saldrá la figura equivocad
 3. Video y miniatura: `node papel/render.mjs .tmp/ID videos/papel/ID.mp4` y `... videos/papel/ID.jpg --mini`.
 Fuentes Lilita One y Fredoka (licencia OFL).
 
+Objetos de analíticas: `["app","815"]` (con `movil`; el número debe ser real) y `["atrapa"]` (barra de porcentaje visto).
+
 ## Ludo de Papel (juego gratis)
 Sin registro, recargas, apuestas ni premios: se puede promocionar en el canal. No enlazar desde él a sitios de juego con dinero real.
 Probar: `node juego/prueba.mjs`. Armar: `node juego/arma.mjs CARPETA ludo-de-papel.netlify.app` y publicar esa carpeta en Netlify (sitio ed70377b-8f98-4edf-b976-5b9c65527deb).

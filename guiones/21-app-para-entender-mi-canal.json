@@ -1,0 +1,81 @@
+{
+ "id": "21-app-para-entender-mi-canal",
+ "publicar": "2027-01-10T19:00:00-05:00",
+ "motor": "papel",
+ "tempo": 112,
+ "tono": 0,
+ "gancho": "¿ENTIENDES TUS NÚMEROS?",
+ "miniatura": {
+  "texto": [
+   "MI APP DE",
+   "YOUTUBE"
+  ],
+  "set": "cielo"
+ },
+ "titulo": "Hice una app con IA para entender mi canal de YouTube",
+ "descripcion": "Copia este pedido y pégalo en tu IA:\n\n\"Hazme un panel de mi canal de YouTube, para celular y con diseño limpio. Muestra vistas, porcentaje visto y me gusta de cada video, un calendario de lo que sigue, y explica cada número en una frase simple. Si falta un dato, dilo: no lo inventes. Mis datos son: [pega los de YouTube Studio]\".\n\nLos números están gratis en YouTube Studio, en la pestaña Estadísticas.\n\n¿Cuántas vistas tiene tu último video? 👇\n\n#shorts #youtube #inteligenciaartificial",
+ "etiquetas": [
+  "analiticas de youtube",
+  "crear app con ia",
+  "youtube studio",
+  "inteligencia artificial",
+  "crecer en youtube",
+  "shorts"
+ ],
+ "escenas": [
+  {
+   "set": "cielo",
+   "lay": "cara",
+   "panel": null,
+   "texto": "¿Subes videos y no entiendes tus números? Mira esto."
+  },
+  {
+   "set": "neon",
+   "lay": "movil",
+   "panel": [
+    "app",
+    "815"
+   ],
+   "texto": "Con inteligencia artificial hice una app, estilo iPhone, que me explica mi canal."
+  },
+  {
+   "set": "rosa",
+   "lay": "panel",
+   "panel": [
+    "lista",
+    "MIRA ESTO",
+    [
+     "Vistas",
+     "Porcentaje visto",
+     "Me gusta"
+    ]
+   ],
+   "texto": "Yo miro tres cosas: vistas, porcentaje visto, y me gusta."
+  },
+  {
+   "set": "rojo",
+   "lay": "panel",
+   "panel": [
+    "atrapa"
+   ],
+   "texto": "El porcentaje visto es clave: te dice si tu historia atrapa, o si la gente se va."
+  },
+  {
+   "set": "verde",
+   "lay": "panel",
+   "panel": [
+    "chat",
+    "Hazme un panel de mi canal y explícame cada número",
+    "¡Listo! Pega tus datos"
+   ],
+   "texto": "¿Quieres una? Pídele un panel de tu canal, y que explique cada número en palabras simples."
+  },
+  {
+   "set": "cielo",
+   "lay": "cara",
+   "panel": null,
+   "texto": "El pedido está en la descripción. ¿Cuántas vistas tiene tu último video?"
+  }
+ ],
+ "musica": 0.55
+}
