@@ -1,0 +1,85 @@
+{
+ "id": "02-tres-chambas-un-dia",
+ "publicar": "2026-12-27T19:00:00-05:00",
+ "tempo": 116,
+ "tono": 2,
+ "gancho": "3 CHAMBAS, 1 DÍA",
+ "miniatura": {
+  "dibujo": "polleria",
+  "t": 1.2,
+  "texto": [
+   "3 CHAMBAS",
+   "EN 1 DÍA"
+  ]
+ },
+ "titulo": "Tres chambas en un solo día (así es mi rutina)",
+ "descripcion": "Mañana de chamba, tarde de pollería y máquinas, noche de notas y código.\n\n¿Cuántas chambas tienes tú? 👇\n\n#shorts #emprendimiento #peru",
+ "etiquetas": [
+  "rutina",
+  "chamba",
+  "shorts",
+  "emprender desde cero",
+  "emprendimiento peru"
+ ],
+ "escenas": [
+  {
+   "texto": "Tres chambas en un solo día. Así es mi rutina.",
+   "set": "cielo",
+   "lay": "panel",
+   "panel": [
+    "reloj"
+   ]
+  },
+  {
+   "texto": "En la mañana, la chamba. Toca cumplir.",
+   "set": "obra",
+   "lay": "panel",
+   "panel": [
+    "cemento"
+   ],
+   "casco": 1
+  },
+  {
+   "texto": "En la tarde, la pollería. Fuego, pollo y clientes.",
+   "set": "pollo",
+   "lay": "panel",
+   "panel": [
+    "pollos"
+   ],
+   "mandil": 1
+  },
+  {
+   "texto": "Y hay que ver las máquinas de la calle.",
+   "set": "calle",
+   "lay": "panel",
+   "panel": [
+    "maquina"
+   ]
+  },
+  {
+   "texto": "En la noche anoto todo: qué salió, qué faltó, y qué queda para mañana.",
+   "set": "noche",
+   "lay": "panel",
+   "panel": [
+    "cuaderno"
+   ]
+  },
+  {
+   "texto": "Si queda energía, abro la computadora y sigo estudiando.",
+   "set": "neon",
+   "lay": "panel",
+   "panel": [
+    "codigo"
+   ]
+  },
+  {
+   "texto": "No todos los días sale perfecto, pero se avanza. ¿Cuántas chambas tienes tú?",
+   "set": "cielo",
+   "lay": "cara",
+   "panel": null,
+   "rotulo": "¿CUÁNTAS TÚ?"
+  }
+ ],
+ "motor": "papel",
+ "musica": 0.55
+}

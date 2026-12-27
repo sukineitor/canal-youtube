@@ -1,0 +1,108 @@
+{
+ "id": "13-cuanto-paga-una-web",
+ "publicar": "2027-01-07T19:00:00-05:00",
+ "motor": "papel",
+ "tempo": 100,
+ "tono": -3,
+ "gancho": "¿CUÁNTO PAGA UNA WEB?",
+ "miniatura": {
+  "texto": [
+   "¿CUÁNTO",
+   "PAGA?"
+  ],
+  "set": "verde"
+ },
+ "titulo": "¿Cuánto paga una web con anuncios? La cuenta clara",
+ "descripcion": "Vistas entre mil, por el CPM. El dólar del ejemplo no es una promesa: cambia según el país, el formato y el público.\n\n¿Cuántas visitas crees que necesitas? 👇\n\n#shorts #inteligenciaartificial #peru",
+ "etiquetas": [
+  "cpm",
+  "monetizar pagina web",
+  "cuanto paga una web",
+  "shorts",
+  "inteligencia artificial",
+  "emprendimiento peru"
+ ],
+ "escenas": [
+  {
+   "set": "verde",
+   "lay": "cara",
+   "panel": null,
+   "texto": "¿Cuánto paga una web con anuncios? Hagamos la cuenta."
+  },
+  {
+   "set": "neon",
+   "lay": "panel",
+   "panel": [
+    "paso",
+    "CPM",
+    "CADA MIL VISTAS",
+    "moneda"
+   ],
+   "texto": "Se paga por cada mil vistas de anuncio. Eso se llama CPM."
+  },
+  {
+   "set": "cielo",
+   "lay": "panel",
+   "panel": [
+    "cuenta",
+    [
+     [
+      "Vistas",
+      "10 000"
+     ],
+     [
+      "Cada mil",
+      "$1"
+     ]
+    ]
+   ],
+   "texto": "Ejemplo: diez mil vistas, a un dólar por cada mil."
+  },
+  {
+   "set": "verde",
+   "lay": "panel",
+   "panel": [
+    "cuenta",
+    [
+     [
+      "10 000 ÷ 1000",
+      "10"
+     ],
+     [
+      "10 × $1",
+      "$10"
+     ]
+    ]
+   ],
+   "texto": "Diez mil entre mil, por uno: son diez dólares."
+  },
+  {
+   "set": "rosa",
+   "lay": "panel",
+   "panel": [
+    "lista",
+    "CAMBIA SEGÚN",
+    [
+     "El país",
+     "El formato",
+     "Tu público"
+    ]
+   ],
+   "texto": "Ese dólar es un ejemplo. Cambia según el país, el formato y la gente."
+  },
+  {
+   "set": "obra",
+   "lay": "cara",
+   "panel": null,
+   "texto": "Por eso, primero visitas, después anuncios. Primero la base.",
+   "casco": 1
+  },
+  {
+   "set": "cielo",
+   "lay": "cara",
+   "panel": null,
+   "texto": "¿Cuántas visitas crees que necesitas?"
+  }
+ ],
+ "musica": 0.55
+}

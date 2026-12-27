@@ -1,0 +1,91 @@
+{
+ "id": "09-le-pides-mal-a-la-ia",
+ "publicar": "2027-01-03T19:00:00-05:00",
+ "motor": "papel",
+ "tempo": 104,
+ "tono": 3,
+ "gancho": "LE PIDES MAL A LA IA",
+ "miniatura": {
+  "texto": [
+   "LE PIDES",
+   "MAL A LA IA"
+  ],
+  "set": "rojo"
+ },
+ "titulo": "Le estás pidiendo mal a la IA (haz esto)",
+ "descripcion": "Qué quiero, para quién y cómo lo quiero. Con eso cambia la respuesta.\n\n¿Qué le vas a pedir hoy? 👇\n\n#shorts #inteligenciaartificial #peru",
+ "etiquetas": [
+  "como usar chatgpt",
+  "prompts",
+  "trucos ia",
+  "shorts",
+  "inteligencia artificial",
+  "emprendimiento peru"
+ ],
+ "escenas": [
+  {
+   "set": "rojo",
+   "lay": "cara",
+   "panel": null,
+   "texto": "Si la inteligencia artificial te responde cualquier cosa, quizá el problema es el pedido."
+  },
+  {
+   "set": "rojo",
+   "lay": "panel",
+   "panel": [
+    "compara",
+    0,
+    "Hazme un logo bonito"
+   ],
+   "texto": "Mal pedido: hazme un logo bonito."
+  },
+  {
+   "set": "verde",
+   "lay": "panel",
+   "panel": [
+    "compara",
+    1,
+    "Logo para pollería, rojo y amarillo, que se lea de lejos"
+   ],
+   "texto": "Buen pedido: logo para pollería, rojo y amarillo, que se lea de lejos."
+  },
+  {
+   "set": "cielo",
+   "lay": "panel",
+   "panel": [
+    "lista",
+    "LA FÓRMULA",
+    [
+     "Qué quiero",
+     "Para quién",
+     "Cómo lo quiero"
+    ]
+   ],
+   "texto": "La fórmula es fácil: qué quiero, para quién, y cómo lo quiero."
+  },
+  {
+   "set": "neon",
+   "lay": "panel",
+   "panel": [
+    "chat",
+    "Bien, pero hazlo más simple y sin sombra",
+    "Claro, aquí va el cambio"
+   ],
+   "texto": "Y si falla, no empieces de cero. Dile qué cambiar."
+  },
+  {
+   "set": "obra",
+   "lay": "cara",
+   "panel": null,
+   "texto": "Es como hablarle al maestro de obra: sin medidas, sale chueco.",
+   "casco": 1
+  },
+  {
+   "set": "cielo",
+   "lay": "cara",
+   "panel": null,
+   "texto": "Guárdalo para tu próximo pedido."
+  }
+ ],
+ "musica": 0.55
+}

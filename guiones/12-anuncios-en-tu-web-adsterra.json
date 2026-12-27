@@ -1,0 +1,100 @@
+{
+ "id": "12-anuncios-en-tu-web-adsterra",
+ "publicar": "2027-01-06T19:00:00-05:00",
+ "motor": "papel",
+ "tempo": 106,
+ "tono": 5,
+ "gancho": "ANUNCIOS EN TU WEB",
+ "miniatura": {
+  "texto": [
+   "ANUNCIOS",
+   "EN TU WEB"
+  ],
+  "set": "cielo"
+ },
+ "titulo": "Cómo poner anuncios en tu web con Adsterra",
+ "descripcion": "Registro, aprobación, formato y código. Sin visitas reales no hay ganancia.\n\nVideo informativo: no es publicidad de Adsterra ni lleva enlace de referido.\n\n¿Lo probarías en tu web? 👇\n\n#shorts #inteligenciaartificial #peru",
+ "etiquetas": [
+  "adsterra",
+  "monetizar pagina web",
+  "anuncios web",
+  "shorts",
+  "inteligencia artificial",
+  "emprendimiento peru"
+ ],
+ "escenas": [
+  {
+   "set": "cielo",
+   "lay": "cara",
+   "panel": null,
+   "texto": "¿Tienes una web? Así se le ponen anuncios con Adsterra."
+  },
+  {
+   "set": "neon",
+   "lay": "panel",
+   "panel": [
+    "paso",
+    1,
+    "AGREGA TU WEB",
+    "web"
+   ],
+   "texto": "Uno: te registras como editor, y agregas tu página."
+  },
+  {
+   "set": "verde",
+   "lay": "panel",
+   "panel": [
+    "lista",
+    "PARA APROBAR",
+    [
+     "Página funcionando",
+     "Política de privacidad",
+     "Contenido permitido"
+    ]
+   ],
+   "texto": "Dos: esperas la aprobación. Necesitas una política de privacidad."
+  },
+  {
+   "set": "rosa",
+   "lay": "panel",
+   "panel": [
+    "anuncio"
+   ],
+   "texto": "Tres: eliges el formato. Para empezar, un banner molesta menos."
+  },
+  {
+   "set": "neon",
+   "lay": "panel",
+   "panel": [
+    "codigo",
+    "anuncio"
+   ],
+   "texto": "Cuatro: copias el código, y lo pegas en tu página."
+  },
+  {
+   "set": "rojo",
+   "lay": "panel",
+   "panel": [
+    "cuenta",
+    [
+     [
+      "Visitas reales",
+      "0"
+     ],
+     [
+      "Ganancia",
+      "$0"
+     ]
+    ]
+   ],
+   "texto": "Y ojo: sin visitas reales, no hay ganancia."
+  },
+  {
+   "set": "cielo",
+   "lay": "cara",
+   "panel": null,
+   "texto": "¿Lo probarías en tu web?"
+  }
+ ],
+ "musica": 0.55
+}

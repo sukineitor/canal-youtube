@@ -1,0 +1,55 @@
+1
+00:00:00,100 --> 00:00:01,360
+Tu página ya funciona en tu
+
+2
+00:00:01,360 --> 00:00:02,960
+compu. Pero nadie más la puede
+
+3
+00:00:02,960 --> 00:00:03,250
+ver.
+
+4
+00:00:03,443 --> 00:00:05,593
+Primero: junta todo en una carpeta.
+
+5
+00:00:05,802 --> 00:00:08,916
+El archivo principal se llama index.html.
+
+6
+00:00:09,045 --> 00:00:10,906
+Segundo: entra a un servicio con
+
+7
+00:00:10,906 --> 00:00:12,596
+plan gratis, como Netlify.
+
+8
+00:00:12,896 --> 00:00:15,525
+Tercero: arrastra la carpeta, y suéltala.
+
+9
+00:00:15,804 --> 00:00:17,123
+Te da un enlace, y ya
+
+10
+00:00:17,123 --> 00:00:18,533
+lo puedes mandar por WhatsApp.
+
+11
+00:00:18,957 --> 00:00:21,036
+Ojo: nunca subas contraseñas en esos
+
+12
+00:00:21,036 --> 00:00:21,586
+archivos.
+
+13
+00:00:21,951 --> 00:00:23,210
+¿A quién le mandarías tu primer
+
+14
+00:00:23,210 --> 00:00:23,620
+enlace?

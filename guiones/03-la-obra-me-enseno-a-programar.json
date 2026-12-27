@@ -1,0 +1,82 @@
+{
+ "id": "03-la-obra-me-enseno-a-programar",
+ "publicar": "2026-12-28T19:00:00-05:00",
+ "tempo": 108,
+ "tono": -2,
+ "gancho": "LA OBRA = EL CÓDIGO",
+ "miniatura": {
+  "dibujo": "casa",
+  "t": 2.15,
+  "texto": [
+   "SI LA BASE FALLA",
+   "SE CAE"
+  ]
+ },
+ "titulo": "La construcción me enseñó a programar",
+ "descripcion": "Base, plano, ladrillo por ladrillo y corregir a tiempo. La obra y el software se parecen más de lo que crees.\n\n¿Qué te enseñó tu primera chamba? 👇\n\n#shorts #emprendimiento #peru",
+ "etiquetas": [
+  "programacion",
+  "construccion",
+  "aprender a programar",
+  "shorts",
+  "emprender desde cero",
+  "emprendimiento peru"
+ ],
+ "escenas": [
+  {
+   "texto": "Si la base está mal, la casa se cae. En el código pasa igual.",
+   "set": "rojo",
+   "lay": "panel",
+   "panel": [
+    "casa",
+    "cae"
+   ]
+  },
+  {
+   "texto": "Yo cargaba cemento, y eso me enseñó a programar.",
+   "set": "obra",
+   "lay": "panel",
+   "panel": [
+    "cemento"
+   ],
+   "casco": 1
+  },
+  {
+   "texto": "En la obra hay un plano. En software también: primero dibujas, después construyes.",
+   "set": "cielo",
+   "lay": "panel",
+   "panel": [
+    "plano"
+   ]
+  },
+  {
+   "texto": "No levantas la pared de golpe. Pones un ladrillo, revisas, y pones otro.",
+   "set": "obra",
+   "lay": "panel",
+   "panel": [
+    "muro"
+   ],
+   "casco": 1
+  },
+  {
+   "texto": "Si algo sale chueco, no botas la casa. Corriges esa parte.",
+   "set": "verde",
+   "lay": "panel",
+   "panel": [
+    "muro",
+    "arregla"
+   ],
+   "casco": 1
+  },
+  {
+   "texto": "No empiezas de cero si ya sabes trabajar. ¿Qué te enseñó tu primera chamba?",
+   "set": "cielo",
+   "lay": "cara",
+   "panel": null,
+   "rotulo": "¿Y TU CHAMBA?",
+   "casco": 1
+  }
+ ],
+ "motor": "papel",
+ "musica": 0.55
+}

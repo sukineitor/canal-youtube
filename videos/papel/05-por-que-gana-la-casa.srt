@@ -1,0 +1,75 @@
+1
+00:00:00,100 --> 00:00:01,940
+Programé juegos de azar. Y esto
+
+2
+00:00:01,940 --> 00:00:02,960
+es lo que el jugador no
+
+3
+00:00:02,960 --> 00:00:03,149
+ve.
+
+4
+00:00:03,375 --> 00:00:05,006
+Dentro del código hay un número.
+
+5
+00:00:05,195 --> 00:00:06,325
+Se llama retorno.
+
+6
+00:00:06,575 --> 00:00:08,016
+Si es noventa y dos, de
+
+7
+00:00:08,016 --> 00:00:10,086
+cada cien soles vuelven, en promedio,
+
+8
+00:00:10,195 --> 00:00:10,805
+noventa y dos.
+
+9
+00:00:11,141 --> 00:00:12,282
+Vuelve a jugar lo que te
+
+10
+00:00:12,282 --> 00:00:14,381
+queda, diez veces. De tus cien
+
+11
+00:00:14,381 --> 00:00:16,262
+soles quedan, en promedio, cuarenta y
+
+12
+00:00:16,262 --> 00:00:16,492
+tres.
+
+13
+00:00:16,820 --> 00:00:18,559
+Puedes tener una racha. Pero el
+
+14
+00:00:18,559 --> 00:00:19,629
+número no se cansa.
+
+15
+00:00:19,852 --> 00:00:21,782
+Es entretenimiento para mayores de edad.
+
+16
+00:00:21,832 --> 00:00:23,751
+No es sueldo, y no reemplaza
+
+17
+00:00:23,751 --> 00:00:24,282
+a la chamba.
+
+18
+00:00:24,565 --> 00:00:26,625
+Si juegas, ponte un tope. Y
+
+19
+00:00:26,625 --> 00:00:28,274
+si ya no es divertido, para.

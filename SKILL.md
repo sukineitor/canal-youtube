@@ -1,0 +1,57 @@
+---
+name: videos-canal
+description: Crea shorts animados verticales en español (30-60 s) para el canal de YouTube del usuario, a partir de su historia (construcción, pollería, máquinas en la calle, software con IA, Kova Store). Úsala cuando pida un video, short, guion o ideas para su canal.
+---
+# Videos del canal
+
+1. Escribe un guion en `guiones/NN-tema.json` (copia uno existente). 65-85 palabras (25-30 s), 6-8 escenas, primera frase = gancho, y `gancho` es el rótulo en pantalla de la primera escena. `miniatura` define portada (dibujo, t, dy, texto en 2 líneas). `publicar` es la fecha. `ritmo` (opcional, 0.88) es la velocidad: menor = más rápido; por debajo de 0.85 se pierden palabras. Primera persona, español peruano sencillo, frases cortas.
+2. Revisa el diseño: `SOLO_HOJA=1 ./crear.sh guiones/NN-tema.json` y mira `.tmp/NN-tema.png`.
+3. Renderiza: `./crear.sh guiones/NN-tema.json`. Salen en `videos/`: MP4 1080x1920, portada JPG, subtítulos SRT y título/descripción/etiquetas TXT.
+4. Muestra el video y espera el visto bueno antes de subirlo.
+
+Requisitos: ffmpeg, node con playwright (Chromium), python3. La voz se descarga sola la primera vez.
+Voces: `es_MX-ald-medium` (grave, por defecto) y `es_MX-claude-high` (más aguda), como segundo argumento de `crear.sh`.
+Si la voz pronuncia mal un nombre, agrégalo a `DICE` en `motor/audio.py`.
+`audio.py` admite cifras, pero suenan mejor escritas en palabras.
+
+## Dibujos disponibles (`"dibujo"`)
+obra, muro, afiliados, polleria, maquina, codigo, humo, cierre (acepta `"rotulo"`), rueda, numero, monedas, barras, racha, balanza, tope, local, logo (Kova Store), catalogo, chat, pago, camion, aromas, casa, dia, cuaderno, robot, error, plano, enlace.
+Para uno nuevo, agrega una función `(t, d, escena)` a `D` en `motor/dibujos.js`. Acción entre y=250 y y=1300; los subtítulos van en y≈1460.
+
+## Reglas
+- No inventar datos de la vida del usuario (fechas, montos, logros). Si falta uno, preguntar.
+- No mostrar, nombrar ni enlazar plataformas de juego con dinero real. Hablar de probabilidad o de programación sí se puede, como contenido educativo.
+- En perfumes, no usar marcas ajenas ni presentar un "inspirado en" como original.
+- No prometer ingresos.
+
+## Videos largos en 3D (carpeta `3d/`, horizontales, 2-3 min)
+1. Escribe la letra o el guion en `3d/cancion.json`. Cada parte tiene escena `e`, modo `m` (`verso`, `coro` afinado o `habla`) y líneas `l`. Solo hechos reales confirmados por Leo.
+2. `python 3d/cancion.py 3d/cancion.json .tmp/ID` crea voz, música y tiempos (necesita `piper-tts numpy pyworld "setuptools<81"`).
+3. `node 3d/render3d.mjs .tmp/ID .tmp/ID/hoja.jpg --hoja 5,20,40` saca fotogramas para revisar. Míralos antes del render completo.
+4. `node 3d/render3d.mjs .tmp/ID videos/ID.mp4` crea el video. Con `--mini` en lugar de `--hoja` crea la miniatura.
+
+Escenas disponibles: calle, obra, muro, escalera, afiliados, polleria, maquinas, perfumes, noche, bloques, cerro, concierto, final. El personaje es una caricatura de Leo, no una copia realista de su cara.
+
+## Shorts en 3D (formato principal desde el 24 dic 2026)
+Guion en `guiones/ID.json` con `"motor":"3d"`, `ritmo` .96 y `musica` .6. Cada escena lleva:
+- `set`: neon, cielo, rosa, verde, rojo u obra (fondo).
+- `lay`: `cara` (primer plano), `panel` (pantalla arriba) o `movil` (celular al lado).
+- `panel`: `['paso',n,TÍTULO,icono]`, `['error',n,TÍTULO,icono]`, `['chat',pregunta,respuesta]`, `['lista',TÍTULO,[3 textos]]`, `['compara',0|1,texto]`, `['onda']`, `['codigo']` o `['codigo','anuncio']`, `['web']`, `['anuncio']`, `['carpeta']`, `['subir']`, `['cuenta',[[rótulo,valor],[rótulo,valor]]]`. Con `movil`: `['webmovil']` o `['enlace']`. Iconos: libro, nube, candado, web, moneda, robot.
+- Opcionales: `casco:1`, `malla:1` (muestra el muñeco en líneas).
+
+Pasos: `python motor/audio.py guiones/ID.json .tmp/ID`, revisar con `node 3d/render3d.mjs .tmp/ID .tmp/ID/h.png --hoja 2,6,10`, luego `node 3d/render3d.mjs .tmp/ID videos/ID.mp4` y `... videos/ID.jpg --mini`.
+En la voz escribe "inteligencia artificial", no "IA": la voz pronuncia mal la sigla.
+
+## Paper cutout (formato principal desde el 27 dic 2026)
+Guion con `"motor":"papel"`, `musica` .55. Cada escena: `set` (neon, rosa, verde, rojo, cielo, noche, obra, pollo, calle), `lay` (`cara`, `panel`, `movil`), `panel` `[objeto, ...datos]` y opcionales `casco`, `mandil`, `triste`, `partes`, `rotulo`.
+Objetos en `papel/objetos.js`: paso, error, chat, lista, compara, onda, codigo, web, anuncio, carpeta, subir, cuenta, reloj, cemento, pollos, maquina, cuaderno, casa, plano, muro, tienda, logo, catalogo, pago, camion, aromas, ruleta, monedas, barras, racha, balanza, tope, robot, elige, boton. Con `movil`: webmovil, enlace.
+Cada pieza se guarda por clave: usa claves únicas o saldrá la figura equivocada.
+1. Voz: `python motor/voz.py guiones/ID.json` con `MODELOS` apuntando a la carpeta que tiene `mb/` (Qwen3-TTS-12Hz-1.7B-Base de Hugging Face, unos 4,5 GB; paquetes: torch CPU, qwen-tts, faster-whisper, soundfile). Voz sintética inventada; referencia en `recursos/voz-leo.wav`. Avisa con "revisar" si una frase no se entiende.
+2. Revisar: `node papel/render.mjs .tmp/ID .tmp/ID/h.png --hoja 2,6,10`.
+3. Video y miniatura: `node papel/render.mjs .tmp/ID videos/papel/ID.mp4` y `... videos/papel/ID.jpg --mini`.
+Fuentes Lilita One y Fredoka (licencia OFL).
+
+## Ludo de Papel (juego gratis)
+Sin registro, recargas, apuestas ni premios: se puede promocionar en el canal. No enlazar desde él a sitios de juego con dinero real.
+Probar: `node juego/prueba.mjs`. Armar: `node juego/arma.mjs CARPETA ludo-de-papel.netlify.app` y publicar esa carpeta en Netlify (sitio ed70377b-8f98-4edf-b976-5b9c65527deb).
+Objetos para shorts: `ludo`, `dado`, `direccion` (dos trozos de la dirección).

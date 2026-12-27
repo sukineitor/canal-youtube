@@ -1,0 +1,103 @@
+{
+ "id": "20-web-whatsapp-paso-a-paso",
+ "publicar": "2026-12-31T12:30:00-05:00",
+ "motor": "papel",
+ "tempo": 112,
+ "tono": 0,
+ "gancho": "PEDIDOS POR WHATSAPP",
+ "miniatura": {
+  "texto": [
+   "WEB PASO",
+   "A PASO"
+  ],
+  "set": "verde"
+ },
+ "titulo": "Haz una web que recibe pedidos por WhatsApp (paso a paso)",
+ "descripcion": "Los 5 pasos:\n1. Haz tu lista: producto, foto y precio.\n2. Dile a la IA: \"Crea una página web en un solo archivo index.html, para celular. Vendo [producto] en [ciudad]. Muestra mi catálogo con foto y precio, un carrito que sume el total y un botón que abra WhatsApp con el pedido escrito. Mi lista es: [pega tu lista]\".\n3. El botón debe abrir: https://wa.me/51TUNUMERO?text=PEDIDO (51 es Perú; el número va sin espacios ni guiones).\n4. Pruébala en tu celular: haz un pedido de verdad.\n5. Súbela a un servicio con plan gratis, como Netlify, y comparte el enlace.\n\n¿Qué vas a vender tú? 👇\n\n#shorts #whatsapp #emprendimiento",
+ "etiquetas": [
+  "vender por whatsapp",
+  "crear pagina web",
+  "pagina web con ia",
+  "pedidos por whatsapp",
+  "tienda online",
+  "shorts",
+  "emprendimiento peru"
+ ],
+ "escenas": [
+  {
+   "set": "verde",
+   "lay": "cara",
+   "panel": null,
+   "texto": "Haz una web que recibe pedidos por WhatsApp. Son cinco pasos."
+  },
+  {
+   "set": "cielo",
+   "lay": "panel",
+   "panel": [
+    "lista",
+    "PASO 1: TU LISTA",
+    [
+     "Producto",
+     "Foto",
+     "Precio"
+    ]
+   ],
+   "texto": "Uno: haz tu lista. Producto, foto, y precio."
+  },
+  {
+   "set": "neon",
+   "lay": "panel",
+   "panel": [
+    "chat",
+    "Hazme una web con catálogo y carrito",
+    "¡Listo! Pásame tu lista"
+   ],
+   "texto": "Dos: pídele a la inteligencia artificial una página con catálogo y carrito."
+  },
+  {
+   "set": "rojo",
+   "lay": "panel",
+   "panel": [
+    "liga"
+   ],
+   "texto": "Tres: que el botón abra WhatsApp, con tu número, y el pedido ya escrito."
+  },
+  {
+   "set": "rosa",
+   "lay": "movil",
+   "panel": [
+    "enlace",
+    [
+     [
+      "Quiero 2 perfumes",
+      1
+     ],
+     [
+      "¡Me llegó bien!",
+      0
+     ],
+     [
+      "Funciona",
+      1
+     ]
+    ]
+   ],
+   "texto": "Cuatro: pruébala en tu celular. Haz un pedido de verdad."
+  },
+  {
+   "set": "noche",
+   "lay": "panel",
+   "panel": [
+    "subir"
+   ],
+   "texto": "Cinco: súbela gratis, y comparte el enlace."
+  },
+  {
+   "set": "verde",
+   "lay": "cara",
+   "panel": null,
+   "texto": "Guarda este video. ¿Qué vas a vender tú?"
+  }
+ ],
+ "musica": 0.55
+}

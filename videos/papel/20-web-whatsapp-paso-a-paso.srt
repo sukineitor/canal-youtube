@@ -1,0 +1,59 @@
+1
+00:00:00,100 --> 00:00:01,600
+Haz una web que recibe pedidos
+
+2
+00:00:01,600 --> 00:00:03,730
+por WhatsApp. Son cinco pasos.
+
+3
+00:00:03,944 --> 00:00:06,453
+Uno: haz tu lista. Producto, foto,
+
+4
+00:00:06,703 --> 00:00:07,033
+y precio.
+
+5
+00:00:07,320 --> 00:00:09,541
+Dos: pídele a la inteligencia artificial
+
+6
+00:00:09,541 --> 00:00:11,490
+una página con catálogo y carrito.
+
+7
+00:00:11,696 --> 00:00:13,586
+Tres: que el botón abra WhatsApp,
+
+8
+00:00:13,836 --> 00:00:15,256
+con tu número, y el pedido
+
+9
+00:00:15,256 --> 00:00:15,707
+ya escrito.
+
+10
+00:00:16,135 --> 00:00:18,355
+Cuatro: pruébala en tu celular. Haz
+
+11
+00:00:18,355 --> 00:00:19,184
+un pedido de verdad.
+
+12
+00:00:19,582 --> 00:00:22,263
+Cinco: súbela gratis, y comparte el
+
+13
+00:00:22,263 --> 00:00:22,632
+enlace.
+
+14
+00:00:22,926 --> 00:00:24,446
+Guarda este video. ¿Qué vas a
+
+15
+00:00:24,446 --> 00:00:24,977
+vender tú?

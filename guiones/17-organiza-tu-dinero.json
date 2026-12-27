@@ -1,0 +1,109 @@
+{
+ "id": "17-organiza-tu-dinero",
+ "publicar": "2027-01-03T12:30:00-05:00",
+ "motor": "papel",
+ "tempo": 110,
+ "tono": 0,
+ "gancho": "TU PLATA EN 4 SOBRES",
+ "miniatura": {
+  "texto": [
+   "TU PLATA",
+   "EN 4 SOBRES"
+  ],
+  "set": "cielo"
+ },
+ "titulo": "Organiza tu dinero en 4 sobres (aunque ganes poco)",
+ "descripcion": "Gastos, deudas, ahorro e inversión. Si toda tu plata está junta, se gasta junta.\n\n¿Cuál sobre tienes vacío? 👇\n\nContenido educativo, no es asesoría financiera.\n\n#shorts #ahorro #dinero",
+ "etiquetas": [
+  "organizar dinero",
+  "metodo de los sobres",
+  "ahorrar ganando poco",
+  "ahorro",
+  "shorts",
+  "educacion financiera",
+  "finanzas personales peru"
+ ],
+ "escenas": [
+  {
+   "set": "cielo",
+   "lay": "cara",
+   "panel": null,
+   "texto": "Si toda tu plata está junta, se gasta junta."
+  },
+  {
+   "set": "verde",
+   "lay": "panel",
+   "panel": [
+    "sobres",
+    [
+     "GASTOS",
+     "DEUDAS",
+     "AHORRO",
+     "INVERTIR"
+    ]
+   ],
+   "texto": "Sepárala en cuatro sobres: gastos, deudas, ahorro, e inversión."
+  },
+  {
+   "set": "rojo",
+   "lay": "panel",
+   "panel": [
+    "lista",
+    "EN ESTE ORDEN",
+    [
+     "Comida y casa",
+     "Cuota de la deuda",
+     "Ahorro, aunque sea poco"
+    ]
+   ],
+   "texto": "Primero, la comida y la casa. Después, la cuota de la deuda. Y luego el ahorro, aunque sea poco."
+  },
+  {
+   "set": "rosa",
+   "lay": "panel",
+   "panel": [
+    "cuenta",
+    [
+     [
+      "Guardas al día",
+      "S/ 5"
+     ],
+     [
+      "En 30 días",
+      "S/ 150"
+     ]
+    ]
+   ],
+   "texto": "Cinco soles al día, en treinta días, son ciento cincuenta soles."
+  },
+  {
+   "set": "noche",
+   "lay": "panel",
+   "panel": [
+    "cuaderno",
+    [
+     [
+      "Lo que entró",
+      1
+     ],
+     [
+      "Lo que salió",
+      0
+     ],
+     [
+      "Lo que quedó",
+      2
+     ]
+    ]
+   ],
+   "texto": "Y anota todo: lo que entra, y lo que sale."
+  },
+  {
+   "set": "cielo",
+   "lay": "cara",
+   "panel": null,
+   "texto": "¿Cuál de los cuatro sobres tienes vacío?"
+  }
+ ],
+ "musica": 0.55
+}

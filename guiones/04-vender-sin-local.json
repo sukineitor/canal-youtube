@@ -1,0 +1,100 @@
+{
+ "id": "04-vender-sin-local",
+ "publicar": "2026-12-29T19:00:00-05:00",
+ "tempo": 118,
+ "tono": 2,
+ "gancho": "VENDER SIN LOCAL",
+ "miniatura": {
+  "dibujo": "local",
+  "t": 1.9,
+  "texto": [
+   "¿VENDER",
+   "SIN LOCAL?"
+  ],
+  "dy": 140
+ },
+ "titulo": "¿Vender perfumes sin tener un local? Lo estoy probando",
+ "descripcion": "Una web con catálogo, pedidos por WhatsApp y envío. Así funciona Kova Store por dentro.\n\n¿Dulce, fresco o amaderado? 👇\n\n#shorts #emprendimiento #peru",
+ "etiquetas": [
+  "vender por whatsapp",
+  "perfumes",
+  "tienda online",
+  "shorts",
+  "emprender desde cero",
+  "emprendimiento peru"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Se puede vender perfumes sin tener un local?",
+   "set": "calle",
+   "lay": "panel",
+   "panel": [
+    "tienda"
+   ]
+  },
+  {
+   "texto": "Eso estoy probando con Kova Store.",
+   "set": "rosa",
+   "lay": "panel",
+   "panel": [
+    "logo"
+   ]
+  },
+  {
+   "texto": "Primero, una web con el catálogo. Eliges y armas tu pedido.",
+   "set": "cielo",
+   "lay": "panel",
+   "panel": [
+    "catalogo"
+   ]
+  },
+  {
+   "texto": "El pedido pasa a WhatsApp, y te atiende una persona de verdad.",
+   "set": "verde",
+   "lay": "movil",
+   "panel": [
+    "enlace",
+    [
+     [
+      "Hola, quiero este perfume",
+      1
+     ],
+     [
+      "¡Hola! Claro que sí",
+      0
+     ],
+     [
+      "¿A dónde te lo envío?",
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "texto": "Pagas con Yape, con Plin, o por BCP.",
+   "set": "neon",
+   "lay": "panel",
+   "panel": [
+    "pago"
+   ]
+  },
+  {
+   "texto": "Y el paquete sale hacia tu casa.",
+   "set": "calle",
+   "lay": "panel",
+   "panel": [
+    "camion"
+   ]
+  },
+  {
+   "texto": "Sin vitrina y sin alquiler. ¿Qué aroma te gusta más: dulce, fresco o amaderado?",
+   "set": "rosa",
+   "lay": "panel",
+   "panel": [
+    "aromas"
+   ]
+  }
+ ],
+ "motor": "papel",
+ "musica": 0.55
+}

@@ -1,0 +1,8 @@
+.tmp/
+.venv/
+*.zip
+__pycache__/
+motor/voces/
+videos/*
+!videos/papel/
+videos/papel/*.mp4

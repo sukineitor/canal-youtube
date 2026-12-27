@@ -1,0 +1,51 @@
+1
+00:00:00,100 --> 00:00:02,759
+¿Quieres invertir? Espera. Primero revisa tres
+
+2
+00:00:02,759 --> 00:00:03,069
+cosas.
+
+3
+00:00:03,452 --> 00:00:05,402
+Uno: ten un ahorro para emergencias,
+
+4
+00:00:05,633 --> 00:00:06,762
+así no vendes apurado.
+
+5
+00:00:07,022 --> 00:00:08,942
+Dos: paga primero la deuda más
+
+6
+00:00:08,942 --> 00:00:10,702
+cara, porque los intereses se siguen
+
+7
+00:00:10,702 --> 00:00:11,151
+sumando.
+
+8
+00:00:11,375 --> 00:00:13,214
+Tres: invierte solo lo que no
+
+9
+00:00:13,214 --> 00:00:15,865
+necesitas pronto. Porque también puede bajar.
+
+10
+00:00:16,039 --> 00:00:17,618
+Y si alguien te promete ganancia
+
+11
+00:00:17,618 --> 00:00:20,588
+segura, desconfía. Averigua si está autorizado.
+
+12
+00:00:20,903 --> 00:00:21,864
+¿Cuál de las tres te falta
+
+13
+00:00:21,864 --> 00:00:22,254
+a ti?

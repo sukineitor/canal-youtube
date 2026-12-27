@@ -1,0 +1,101 @@
+{
+ "id": "06-web-que-vende-por-whatsapp",
+ "publicar": "2026-12-31T19:00:00-05:00",
+ "tempo": 118,
+ "tono": 3,
+ "gancho": "VENDE POR WHATSAPP",
+ "miniatura": {
+  "dibujo": "enlace",
+  "t": 3.6,
+  "d": 4,
+  "texto": [
+   "TU WEB VENDE",
+   "POR WHATSAPP"
+  ],
+  "dy": 190
+ },
+ "titulo": "El truco para vender por WhatsApp con una web simple",
+ "descripcion": "Sin pasarela de pago: el botón abre WhatsApp con el pedido ya escrito.\n\n¿Quieres el paso a paso? Comenta WEB 👇\n\n#shorts #emprendimiento #peru",
+ "etiquetas": [
+  "vender por whatsapp",
+  "crear pagina web",
+  "tienda online",
+  "shorts",
+  "emprender desde cero",
+  "emprendimiento peru"
+ ],
+ "escenas": [
+  {
+   "texto": "Esta web no cobra con tarjeta, y aun así recibe pedidos.",
+   "set": "neon",
+   "lay": "panel",
+   "panel": [
+    "web"
+   ]
+  },
+  {
+   "texto": "El cliente elige, y el carrito suma solo.",
+   "set": "cielo",
+   "lay": "panel",
+   "panel": [
+    "catalogo"
+   ]
+  },
+  {
+   "texto": "El truco está en el botón: abre WhatsApp con el pedido ya escrito.",
+   "set": "verde",
+   "lay": "panel",
+   "panel": [
+    "boton"
+   ]
+  },
+  {
+   "texto": "El cliente toca enviar, y el asesor recibe todo listo.",
+   "set": "rosa",
+   "lay": "movil",
+   "panel": [
+    "enlace",
+    [
+     [
+      "Quiero 2 perfumes",
+      1
+     ],
+     [
+      "¡Recibido! Lo preparo",
+      0
+     ],
+     [
+      "Gracias",
+      1
+     ]
+    ]
+   ]
+  },
+  {
+   "texto": "El pago se coordina en el mismo chat.",
+   "set": "calle",
+   "lay": "panel",
+   "panel": [
+    "pago"
+   ]
+  },
+  {
+   "texto": "Para empezar no necesitas un sistema gigante. Necesitas que te puedan comprar.",
+   "set": "obra",
+   "lay": "panel",
+   "panel": [
+    "plano"
+   ],
+   "casco": 1
+  },
+  {
+   "texto": "¿Te enseño a hacerla paso a paso? Comenta: web.",
+   "set": "cielo",
+   "lay": "cara",
+   "panel": null,
+   "rotulo": "COMENTA: WEB"
+  }
+ ],
+ "motor": "papel",
+ "musica": 0.55
+}

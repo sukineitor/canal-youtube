@@ -1,0 +1,51 @@
+1
+00:00:00,100 --> 00:00:01,590
+Tienes mil soles en la mano.
+
+2
+00:00:01,780 --> 00:00:02,810
+¿Cuánto es tuyo de verdad?
+
+3
+00:00:03,140 --> 00:00:05,179
+Si debes setecientos, lo tuyo son
+
+4
+00:00:05,179 --> 00:00:05,950
+trescientos.
+
+5
+00:00:06,139 --> 00:00:08,060
+Esa resta se llama patrimonio: lo
+
+6
+00:00:08,060 --> 00:00:09,810
+que tienes, menos lo que debes.
+
+7
+00:00:10,057 --> 00:00:11,837
+Una deuda para aparentar solo te
+
+8
+00:00:11,837 --> 00:00:13,678
+quita. Una deuda para trabajar puede
+
+9
+00:00:13,678 --> 00:00:14,048
+ayudar.
+
+10
+00:00:14,384 --> 00:00:15,364
+Pero solo si lo que te
+
+11
+00:00:15,364 --> 00:00:16,853
+deja alcanza para pagar la cuota.
+
+12
+00:00:17,074 --> 00:00:18,614
+Haz tu resta hoy. ¿Te salió
+
+13
+00:00:18,614 --> 00:00:19,763
+positivo, o negativo?

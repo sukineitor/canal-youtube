@@ -1,0 +1,55 @@
+1
+00:00:00,100 --> 00:00:02,060
+Si la inteligencia artificial te responde
+
+2
+00:00:02,060 --> 00:00:03,779
+cualquier cosa, quizá el problema es
+
+3
+00:00:03,779 --> 00:00:04,309
+el pedido.
+
+4
+00:00:04,493 --> 00:00:06,463
+Mal pedido: hazme un logo bonito.
+
+5
+00:00:06,815 --> 00:00:09,156
+Buen pedido: logo para pollería, rojo
+
+6
+00:00:09,156 --> 00:00:10,455
+y amarillo, que se lea de
+
+7
+00:00:10,455 --> 00:00:10,805
+lejos.
+
+8
+00:00:11,102 --> 00:00:12,952
+La fórmula es fácil: qué quiero,
+
+9
+00:00:13,223 --> 00:00:14,893
+para quién, y cómo lo quiero.
+
+10
+00:00:15,157 --> 00:00:16,797
+Y si falla, no empieces de
+
+11
+00:00:16,797 --> 00:00:18,187
+cero. Dile qué cambiar.
+
+12
+00:00:18,585 --> 00:00:19,946
+Es como hablarle al maestro de
+
+13
+00:00:19,946 --> 00:00:22,256
+obra: sin medidas, sale chueco.
+
+14
+00:00:22,501 --> 00:00:24,111
+Guárdalo para tu próximo pedido.

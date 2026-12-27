@@ -1,0 +1,55 @@
+1
+00:00:00,100 --> 00:00:01,679
+¿Se puede vender perfumes sin tener
+
+2
+00:00:01,679 --> 00:00:02,049
+un local?
+
+3
+00:00:02,434 --> 00:00:04,064
+Eso estoy probando con Kova Store.
+
+4
+00:00:04,320 --> 00:00:05,990
+Primero, una web con el catálogo.
+
+5
+00:00:06,280 --> 00:00:07,690
+Eliges y armas tu pedido.
+
+6
+00:00:07,945 --> 00:00:09,846
+El pedido pasa a WhatsApp, y
+
+7
+00:00:09,846 --> 00:00:11,195
+te atiende una persona de verdad.
+
+8
+00:00:11,509 --> 00:00:13,369
+Pagas con Yape, con Plin, o
+
+9
+00:00:13,369 --> 00:00:14,060
+por BCP.
+
+10
+00:00:14,288 --> 00:00:15,507
+Y el paquete sale hacia tu
+
+11
+00:00:15,507 --> 00:00:15,737
+casa.
+
+12
+00:00:16,010 --> 00:00:17,850
+Sin vitrina y sin alquiler. ¿Qué
+
+13
+00:00:17,850 --> 00:00:19,971
+aroma te gusta más: dulce, fresco
+
+14
+00:00:19,971 --> 00:00:20,640
+o amaderado?

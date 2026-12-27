@@ -1,0 +1,92 @@
+{
+ "id": "08-este-video-lo-hizo-una-ia",
+ "publicar": "2027-01-02T19:00:00-05:00",
+ "motor": "papel",
+ "tempo": 110,
+ "tono": 0,
+ "gancho": "ESTE VIDEO LO HIZO UNA IA",
+ "miniatura": {
+  "texto": [
+   "HECHO",
+   "CON IA"
+  ],
+  "set": "neon"
+ },
+ "titulo": "Este video lo hice con IA, así fue (5 pasos)",
+ "descripcion": "Historia, guion, voz, código y revisión. Así se hizo este mismo video.\n\n¿De qué harías tu primer video? 👇\n\n#shorts #inteligenciaartificial #peru",
+ "etiquetas": [
+  "videos con ia",
+  "animacion con ia",
+  "como hacer videos con ia",
+  "shorts",
+  "inteligencia artificial",
+  "emprendimiento peru"
+ ],
+ "escenas": [
+  {
+   "set": "neon",
+   "lay": "cara",
+   "panel": null,
+   "texto": "Este video lo hice con inteligencia artificial. Y este muñeco también."
+  },
+  {
+   "set": "obra",
+   "lay": "panel",
+   "panel": [
+    "paso",
+    1,
+    "TU HISTORIA",
+    "libro"
+   ],
+   "texto": "Paso uno: la historia. La pongo yo, porque la inteligencia artificial no vivió mi vida."
+  },
+  {
+   "set": "cielo",
+   "lay": "panel",
+   "panel": [
+    "chat",
+    "Escribe un guion de 30 segundos, frase por frase",
+    "Listo. Escena 1…"
+   ],
+   "texto": "Paso dos: le pido un guion corto, frase por frase."
+  },
+  {
+   "set": "rosa",
+   "lay": "panel",
+   "panel": [
+    "onda"
+   ],
+   "texto": "Paso tres: una voz de computadora lee el guion."
+  },
+  {
+   "set": "neon",
+   "lay": "panel",
+   "panel": [
+    "codigo"
+   ],
+   "texto": "Paso cuatro: la inteligencia artificial escribe código, y el código me dibuja.",
+   "partes": 1
+  },
+  {
+   "set": "verde",
+   "lay": "panel",
+   "panel": [
+    "lista",
+    "REVISAR",
+    [
+     "¿Es verdad?",
+     "¿Se entiende?",
+     "¿Se ve bien?"
+    ]
+   ],
+   "texto": "Paso cinco: reviso todo, porque la máquina también se equivoca."
+  },
+  {
+   "set": "cielo",
+   "lay": "cara",
+   "panel": null,
+   "texto": "¿De qué harías tu primer video? Te leo."
+  }
+ ],
+ "musica": 0.55
+}

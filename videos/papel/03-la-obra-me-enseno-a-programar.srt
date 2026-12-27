@@ -1,0 +1,63 @@
+1
+00:00:00,100 --> 00:00:01,480
+Si la base está mal, la
+
+2
+00:00:01,480 --> 00:00:02,980
+casa se cae. En el código
+
+3
+00:00:02,980 --> 00:00:03,649
+pasa igual.
+
+4
+00:00:03,988 --> 00:00:05,788
+Yo cargaba cemento, y eso me
+
+5
+00:00:05,788 --> 00:00:06,738
+enseñó a programar.
+
+6
+00:00:06,927 --> 00:00:07,998
+En la obra hay un plano.
+
+7
+00:00:08,268 --> 00:00:10,907
+En software también: primero dibujas, después
+
+8
+00:00:10,907 --> 00:00:11,637
+construyes.
+
+9
+00:00:11,888 --> 00:00:13,319
+No levantas la pared de golpe.
+
+10
+00:00:13,569 --> 00:00:15,929
+Pones un ladrillo, revisas, y pones
+
+11
+00:00:15,929 --> 00:00:16,219
+otro.
+
+12
+00:00:16,504 --> 00:00:18,425
+Si algo sale chueco, no botas
+
+13
+00:00:18,425 --> 00:00:20,094
+la casa. Corriges esa parte.
+
+14
+00:00:20,399 --> 00:00:21,678
+No empiezas de cero si ya
+
+15
+00:00:21,678 --> 00:00:23,359
+sabes trabajar. ¿Qué te enseñó tu
+
+16
+00:00:23,359 --> 00:00:24,009
+primera chamba?

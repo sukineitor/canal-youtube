@@ -1,0 +1,86 @@
+{
+ "id": "11-sube-tu-web-gratis",
+ "publicar": "2027-01-05T19:00:00-05:00",
+ "motor": "papel",
+ "tempo": 108,
+ "tono": 2,
+ "gancho": "TU WEB, ONLINE Y GRATIS",
+ "miniatura": {
+  "texto": [
+   "TU WEB",
+   "GRATIS"
+  ],
+  "set": "neon"
+ },
+ "titulo": "Pon tu página web en internet gratis (3 pasos)",
+ "descripcion": "Una carpeta, un servicio con plan gratis y arrastrar. Nunca subas contraseñas en esos archivos.\n\n¿A quién le mandarías tu primer enlace? 👇\n\n#shorts #inteligenciaartificial #peru",
+ "etiquetas": [
+  "subir pagina web gratis",
+  "hosting gratis",
+  "netlify",
+  "shorts",
+  "inteligencia artificial",
+  "emprendimiento peru"
+ ],
+ "escenas": [
+  {
+   "set": "neon",
+   "lay": "cara",
+   "panel": null,
+   "texto": "Tu página ya funciona en tu compu. Pero nadie más la puede ver."
+  },
+  {
+   "set": "cielo",
+   "lay": "panel",
+   "panel": [
+    "carpeta"
+   ],
+   "texto": "Primero: junta todo en una carpeta. El archivo principal se llama index.html."
+  },
+  {
+   "set": "rosa",
+   "lay": "panel",
+   "panel": [
+    "paso",
+    2,
+    "PLAN GRATIS",
+    "nube"
+   ],
+   "texto": "Segundo: entra a un servicio con plan gratis, como Netlify."
+  },
+  {
+   "set": "verde",
+   "lay": "panel",
+   "panel": [
+    "subir"
+   ],
+   "texto": "Tercero: arrastra la carpeta, y suéltala."
+  },
+  {
+   "set": "cielo",
+   "lay": "movil",
+   "panel": [
+    "enlace"
+   ],
+   "texto": "Te da un enlace, y ya lo puedes mandar por WhatsApp."
+  },
+  {
+   "set": "rojo",
+   "lay": "panel",
+   "panel": [
+    "paso",
+    "!",
+    "SIN CLAVES",
+    "candado"
+   ],
+   "texto": "Ojo: nunca subas contraseñas en esos archivos."
+  },
+  {
+   "set": "cielo",
+   "lay": "cara",
+   "panel": null,
+   "texto": "¿A quién le mandarías tu primer enlace?"
+  }
+ ],
+ "musica": 0.55
+}

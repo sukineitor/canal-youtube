@@ -1,0 +1,59 @@
+1
+00:00:00,100 --> 00:00:02,109
+La inteligencia artificial escribe el código.
+
+2
+00:00:02,379 --> 00:00:03,810
+Entonces, ¿qué hago yo?
+
+3
+00:00:04,072 --> 00:00:06,251
+Primero, decido qué construir. Eso la
+
+4
+00:00:06,251 --> 00:00:07,261
+máquina no lo sabe.
+
+5
+00:00:07,525 --> 00:00:09,185
+Le pido una parte pequeña, y
+
+6
+00:00:09,185 --> 00:00:10,015
+leo lo que me da.
+
+7
+00:00:10,231 --> 00:00:11,752
+A veces se equivoca, y lo
+
+8
+00:00:11,752 --> 00:00:13,612
+dice con mucha seguridad. Por eso
+
+9
+00:00:13,612 --> 00:00:14,561
+hay que probar todo.
+
+10
+00:00:14,771 --> 00:00:16,411
+Si no entiendes la base, se
+
+11
+00:00:16,411 --> 00:00:17,060
+te cae encima.
+
+12
+00:00:17,428 --> 00:00:19,248
+La máquina es la herramienta. Quien
+
+13
+00:00:19,248 --> 00:00:20,297
+construye eres tú.
+
+14
+00:00:20,492 --> 00:00:21,652
+¿Tú la usarías para crear tu
+
+15
+00:00:21,652 --> 00:00:22,102
+negocio?

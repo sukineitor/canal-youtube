@@ -1,0 +1,35 @@
+// Paper cutout: cada pieza es una silueta recortada con textura, canto claro y sombra propia.
+export const PI=Math.PI,S=Math.sin,C=Math.cos,cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),mix=(a,b,k)=>a+(b-a)*k,ss=(a,b,x)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)};
+export const pop=x=>{x=cl(x);return x<=0?0:1+2.4*(x-1)**3+1.4*(x-1)**2},az=i=>{const x=S(i*127.1+311.7)*43758.5453;return x-Math.floor(x)};
+export const F1='Lilita',F2='Fredok';
+export const K={crema:'#fbf3df',tinta:'#2b2440',rojo:'#e4503f',nar:'#f28a30',ama:'#f9c440',ver:'#3fa66b',tur:'#35b0ab',azu:'#3a78c9',mar:'#2c3a66',mor:'#7a55b8',ros:'#f0819a',mad:'#a8683c',piel:'#edb68b',piel2:'#d99a6b',pelo:'#241c26',gris:'#8d8c99',lad:'#c4593b'};
+let tx;const lienzo=(w,h)=>{const c=document.createElement('canvas');c.width=Math.ceil(w);c.height=Math.ceil(h);return c};
+function textura(){const n=512,c=lienzo(n,n),g=c.getContext('2d'),d=g.createImageData(n,n);let s=1;const r=()=>(s=(s*16807)%2147483647)/2147483647;const b=[...Array(3)].map((_,k)=>{const m=[64,24,8][k],q=Math.ceil(n/m);return{m,q,v:[...Array(q*q)].map(r)}});
+ for(let y=0;y<n;y++)for(let x=0;x<n;x++){let v=0;b.forEach(({m,q,v:a},k)=>{const X=x/m,Y=y/m,i=X|0,j=Y|0,u=X-i,w=Y-j,A=a[(i%q)+(j%q)*q],B=a[((i+1)%q)+(j%q)*q],D=a[(i%q)+((j+1)%q)*q],E=a[((i+1)%q)+((j+1)%q)*q];v+=(mix(mix(A,B,u),mix(D,E,u),w)-.5)*[16,14,16][k]});v+=(r()-.5)*26;const p=(y*n+x)*4,z=128+v;d.data[p]=d.data[p+1]=d.data[p+2]=z;d.data[p+3]=255}
+ g.putImageData(d,0,0);for(let i=0;i<420;i++){g.strokeStyle=r()<.5?'rgba(255,255,255,.10)':'rgba(0,0,0,.09)';g.lineWidth=.8+r();const x=r()*n,y=r()*n,a=r()*6.3,l=8+r()*22;g.beginPath();g.moveTo(x,y);g.quadraticCurveTo(x+C(a)*l*.5+r()*6,y+S(a)*l*.5,x+C(a+.4)*l,y+S(a+.4)*l);g.stroke()}return c}
+// siluetas (centradas)
+export const rc=(w,h,r=10)=>{const p=[],a=w/2,b=h/2;r=Math.min(r,a,b);[[a-r,-b+r,-PI/2],[a-r,b-r,0],[-a+r,b-r,PI/2],[-a+r,-b+r,PI]].forEach(([x,y,o])=>{const n=Math.max(2,Math.round(r/7));for(let i=0;i<=n;i++)p.push([x+C(o+i/n*PI/2)*r,y+S(o+i/n*PI/2)*r])});return p};
+export const ci=(r,q=r)=>{const n=Math.max(10,Math.round(Math.sqrt(r+q)*2.4));return[...Array(n)].map((_,i)=>[C(i/n*2*PI)*r,S(i/n*2*PI)*q])};
+export const es=(n,a,b,o=-PI/2)=>[...Array(n*2)].map((_,i)=>{const r=i%2?b:a;return[C(o+i*PI/n)*r,S(o+i*PI/n)*r]});
+export const nube=(w,h)=>{const p=[];const l=[[-.36,.05,.26],[-.12,-.2,.32],[.18,-.12,.28],[.38,.08,.22]];for(let i=0;i<=60;i++){const x=mix(-.5,.5,i/60);let y=.32;l.forEach(([a,b,r])=>{const d=r*r-(x-a)**2;if(d>0)y=Math.min(y,b-Math.sqrt(d))});p.push([x*w,y*h*1.2])}p.push([.5*w,.36*h],[-.5*w,.36*h]);return p};
+function corta(p,amp,sem){const o=[];p.forEach((a,i)=>{const b=p[(i+1)%p.length],l=Math.hypot(b[0]-a[0],b[1]-a[1]),n=Math.max(1,Math.round(l/70));for(let k=0;k<n;k++){const u=k/n,q=o.length+sem*31;o.push([mix(a[0],b[0],u)+(az(q)-.5)*amp,mix(a[1],b[1],u)+(az(q+.5)-.5)*amp])}});return o}
+export const traza=(g,p)=>{g.beginPath();p.forEach(([x,y],i)=>i?g.lineTo(x,y):g.moveTo(x,y));g.closePath()};
+const M=new Map();
+const papel=(g,w,h,al=.55)=>{tx||=textura();g.globalCompositeOperation='overlay';g.globalAlpha=al;g.fillStyle=g.createPattern(tx,'repeat');g.fillRect(-w,-h,2*w,2*h);g.globalAlpha=1;g.globalCompositeOperation='source-over'};
+let semilla=1;
+export function pieza(key,forma,color,{b=0,amp=2.2,den,liso}={}){let s=M.get(key);if(s)return s;const p=corta(typeof forma=='function'?forma():forma,amp,semilla++);let w=0,h=0;p.forEach(([x,y])=>{w=Math.max(w,Math.abs(x));h=Math.max(h,Math.abs(y))});const m=b+4;w+=m;h+=m;const c=lienzo(2*w,2*h),g=c.getContext('2d');g.translate(w,h);g.lineJoin='round';
+ if(b){traza(g,p);g.lineWidth=2*b;g.strokeStyle=g.fillStyle=K.crema;g.stroke();g.fill();g.globalCompositeOperation='source-atop';papel2(g,w,h);g.globalCompositeOperation='source-over'}
+ g.save();traza(g,p);g.clip();g.fillStyle=color;g.fillRect(-w,-h,2*w,2*h);if(den)den(g,w-m,h-m);papel(g,w,h);if(!liso){const l=g.createLinearGradient(-w,-h,w*.6,h);l.addColorStop(0,'rgba(255,250,230,.16)');l.addColorStop(1,'rgba(30,10,50,.13)');g.fillStyle=l;g.fillRect(-w,-h,2*w,2*h)}
+ g.lineWidth=3.4;g.strokeStyle='rgba(255,255,255,.42)';g.translate(1.2,1.4);traza(g,p);g.stroke();g.translate(-2.6,-3);g.strokeStyle='rgba(30,10,40,.20)';traza(g,p);g.stroke();g.restore();
+ s={c,w,h};M.set(key,s);return s}
+const papel2=(g,w,h)=>{tx||=textura();g.globalAlpha=.12;g.fillStyle=g.createPattern(tx,'repeat');g.fillRect(-w,-h,2*w,2*h);g.globalAlpha=1};
+export function texto(key,s,z,color,{b=0,f=F1,max=0}={}){key='T'+key+s+z+color+b+f+max;let o=M.get(key);if(o)return o;const q=lienzo(4,4).getContext('2d');q.font=`${f==F2?600:400} ${z}px ${f}`;let m=q.measureText(s).width;if(max&&m>max){z*=max/m;m=max}const w=m/2+b+8,h=z*.72+b+4,c=lienzo(2*w,2*h),g=c.getContext('2d');g.translate(w,h);g.font=`${f==F2?600:400} ${z}px ${f}`;g.textAlign='center';g.textBaseline='middle';g.lineJoin='round';if(b){g.lineWidth=2*b;g.strokeStyle=K.crema;g.strokeText(s,0,z*.04)}g.fillStyle=color;g.fillText(s,0,z*.04);g.globalCompositeOperation='source-atop';papel2(g,w,h);o={c,w,h,m,z};M.set(key,o);return o}
+export function pon(g,s,x,y,{r=0,e=1,ex=1,ey=1,z=1,a=1}={}){if(e<=0||ex==0||ey==0)return;g.save();g.translate(x,y);if(r)g.rotate(r);g.scale(e*ex,e*ey);if(z){g.shadowColor='rgba(28,10,45,.42)';g.shadowBlur=5+9*z;g.shadowOffsetX=3+3*z;g.shadowOffsetY=4+7*z}if(a<1)g.globalAlpha=a;g.drawImage(s.c,-s.w,-s.h);g.restore()}
+export const H=(g,key,forma,color,x,y,o={})=>pon(g,pieza(key,forma,color,o),x,y,o);
+export const Tx=(g,s,x,y,z,color,o={})=>pon(g,texto('',s,z,color,o),x,y,{z:0,...o});
+export const en=(g,x,y,k,r,f)=>{if(k<=0)return;g.save();g.translate(x,y);g.rotate(r);g.scale(k,k);f();g.restore()};
+export function capa(key,w,h,f){let s=M.get(key);if(!s){const c=lienzo(w,h);f(c.getContext('2d'));s={c,w:w/2,h:h/2};M.set(key,s)}return s}
+export const hilo=(g,x,y,x2,y2)=>{g.strokeStyle='rgba(43,36,64,.55)';g.lineWidth=3;g.beginPath();g.moveTo(x,y);g.lineTo(x2,y2);g.stroke()};
+// letras recortadas una por una
+export function titulo(g,s,y,z,t,cols=[K.ama,K.crema],max=960,ang=-.03){const ws=s.split(' ');let tam=z;const an=q=>[...s].reduce((a,c)=>a+(c==' '?q*.28:texto('l',c,Math.round(q),K.tinta).m+q*.16),0);while(an(tam)>max)tam*=.96;tam=Math.round(tam);let x=-an(tam)/2,n=0;g.save();g.translate(540,y);g.rotate(ang);[...s].forEach((c,i)=>{if(c==' '){x+=tam*.28;n++;return}const m=texto('l',c,tam,K.tinta).m,w=m+tam*.13,k=t==null?1:pop((t-i*.018)*5+.25);pon(g,pieza('L'+c+tam+cols[n%cols.length]+(i%3),()=>rc(w,tam*(1.04+.06*az(i)),5),cols[n%cols.length],{amp:5}),x+w/2,(az(i+9)-.5)*tam*.1,{r:(az(i+4)-.5)*.11,e:k,z:1.3});en(g,x+w/2,(az(i+9)-.5)*tam*.1,k,(az(i+4)-.5)*.11,()=>pon(g,texto('l',c,tam,K.tinta),0,0,{z:0}));x+=w+tam*.03});g.restore()}
+export function titulos(g,s,y,z,t,cols,max,ang,paso=172){let L=[s];const w=s.split(' ');if(s.length>12&&w.length>1){let m=1e9;for(let i=1;i<w.length;i++){const a=w.slice(0,i).join(' '),b=w.slice(i).join(' '),d=Math.max(a.length,b.length);if(d<m){m=d;L=[a,b]}}}L.forEach((l,i)=>titulo(g,l,y+(i-(L.length-1)/2)*paso,z,t==null?null:t-i*.12,i?[...cols].reverse():cols,max,ang));return L.length}

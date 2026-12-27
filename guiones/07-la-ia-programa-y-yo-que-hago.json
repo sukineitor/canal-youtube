@@ -1,0 +1,91 @@
+{
+ "id": "07-la-ia-programa-y-yo-que-hago",
+ "publicar": "2027-01-01T19:00:00-05:00",
+ "tempo": 110,
+ "tono": 0,
+ "gancho": "¿LA IA ME REEMPLAZA?",
+ "miniatura": {
+  "dibujo": "robot",
+  "t": 1.0,
+  "texto": [
+   "LA IA PROGRAMA",
+   "¿Y YO?"
+  ]
+ },
+ "titulo": "La IA escribe el código. Entonces, ¿qué hago yo?",
+ "descripcion": "Aprendo ingeniería de software con IA, y esto es lo que ella no hace por mí.\n\n¿La usarías para crear tu negocio? 👇\n\n#shorts #emprendimiento #peru",
+ "etiquetas": [
+  "inteligencia artificial",
+  "aprender a programar",
+  "programar con ia",
+  "shorts",
+  "emprender desde cero",
+  "emprendimiento peru"
+ ],
+ "escenas": [
+  {
+   "texto": "La inteligencia artificial escribe el código. Entonces, ¿qué hago yo?",
+   "set": "neon",
+   "lay": "panel",
+   "panel": [
+    "robot"
+   ]
+  },
+  {
+   "texto": "Primero, decido qué construir. Eso la máquina no lo sabe.",
+   "set": "cielo",
+   "lay": "panel",
+   "panel": [
+    "elige"
+   ]
+  },
+  {
+   "texto": "Le pido una parte pequeña, y leo lo que me da.",
+   "set": "noche",
+   "lay": "panel",
+   "panel": [
+    "codigo"
+   ]
+  },
+  {
+   "texto": "A veces se equivoca, y lo dice con mucha seguridad. Por eso hay que probar todo.",
+   "set": "rojo",
+   "lay": "panel",
+   "panel": [
+    "error",
+    "!",
+    "PRUEBA TODO",
+    "robot"
+   ]
+  },
+  {
+   "texto": "Si no entiendes la base, se te cae encima.",
+   "set": "obra",
+   "lay": "panel",
+   "panel": [
+    "casa",
+    "cae"
+   ],
+   "casco": 1,
+   "triste": 1
+  },
+  {
+   "texto": "La máquina es la herramienta. Quien construye eres tú.",
+   "set": "verde",
+   "lay": "panel",
+   "panel": [
+    "muro"
+   ],
+   "casco": 1
+  },
+  {
+   "texto": "¿Tú la usarías para crear tu negocio?",
+   "set": "rosa",
+   "lay": "cara",
+   "panel": null,
+   "rotulo": "¿LA USARÍAS?"
+  }
+ ],
+ "motor": "papel",
+ "musica": 0.55
+}

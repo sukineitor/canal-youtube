@@ -1,0 +1,51 @@
+1
+00:00:00,100 --> 00:00:01,580
+¿Tienes una web? Así se le
+
+2
+00:00:01,580 --> 00:00:03,049
+ponen anuncios con Adsterra.
+
+3
+00:00:03,257 --> 00:00:05,317
+Uno: te registras como editor, y
+
+4
+00:00:05,317 --> 00:00:06,086
+agregas tu página.
+
+5
+00:00:06,424 --> 00:00:09,243
+Dos: esperas la aprobación. Necesitas una
+
+6
+00:00:09,243 --> 00:00:10,413
+política de privacidad.
+
+7
+00:00:10,627 --> 00:00:12,977
+Tres: eliges el formato. Para empezar,
+
+8
+00:00:13,367 --> 00:00:14,537
+un banner molesta menos.
+
+9
+00:00:14,903 --> 00:00:16,824
+Cuatro: copias el código, y lo
+
+10
+00:00:16,824 --> 00:00:17,614
+pegas en tu página.
+
+11
+00:00:17,964 --> 00:00:20,385
+Y ojo: sin visitas reales, no
+
+12
+00:00:20,385 --> 00:00:20,995
+hay ganancia.
+
+13
+00:00:21,289 --> 00:00:22,399
+¿Lo probarías en tu web?

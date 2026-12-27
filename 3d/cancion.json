@@ -1,0 +1,20 @@
+{"id":"l01-de-cemento-a-codigo-3d","tempo":92,"ritmo":0.92,
+"titulo":"De cemento a código 🧱💻 Mi historia en una canción (animación 3D)",
+"descripcion":"Bolsas de cemento, una pollería, máquinas en la calle, perfumes y ahora software con IA. Mi historia real, contada con música y animación 3D.\n\n¿Y tú, desde dónde estás empezando? Te leo en los comentarios 👇\n\nPersonaje animado, voz y música hechos por computadora. La historia es mía.\n\n#emprendimiento #peru #animacion3d",
+"etiquetas":["animacion 3d","historia real","cancion motivadora","emprender desde cero","programar con ia","emprendimiento peru"],
+"partes":[
+{"e":"calle","m":"habla","pre":8,"l":["Esta es mi historia. Sin oficina, y sin equipo gigante."]},
+{"e":"obra","m":"verso","pre":4,"l":["Bolsa de cemento, polvo en la mañana,","la obra te enseña que nada se regala."]},
+{"e":"muro","m":"verso","l":["Primero la base, después la pared,","ladrillo por ladrillo, así se hace bien."]},
+{"e":"escalera","m":"coro","l":["Paso a paso, de cero a más,","si hoy me caigo, me vuelvo a parar.","Sin humo, sin cuento, sin nada que ocultar:","de cemento a código, y no voy a parar."],"post":8},
+{"e":"afiliados","m":"verso","l":["Probé con afiliados, buscando otra entrada,","probar es aprender, aunque no salga nada."]},
+{"e":"polleria","m":"verso","l":["Después la pollería, la brasa encendida,","el que atiende a la gente, aprende de la vida."]},
+{"e":"maquinas","m":"verso","l":["Máquinas en la calle, monedas que suenan,","trabajo de día, y de noche hay tarea."]},
+{"e":"perfumes","m":"verso","l":["Perfumes en la web, pedido por mensaje,","Kova Store recién empieza, y sigue el viaje."]},
+{"e":"escalera","m":"coro","l":["Paso a paso, de cero a más,","si hoy me caigo, me vuelvo a parar.","Sin humo, sin cuento, sin nada que ocultar:","de cemento a código, y no voy a parar."],"post":8},
+{"e":"noche","m":"verso","l":["Pantalla prendida, el barrio dormido,","le pregunto a la IA, y no me doy por vencido.","Ella escribe rápido, yo pongo la idea,","si algo sale mal, lo arreglo como sea."]},
+{"e":"bloques","m":"verso","l":["Un programa es igual que levantar un muro:","si la base está chueca, se cae seguro."]},
+{"e":"cerro","m":"habla","pre":4,"l":["¿Y sabes qué aprendí?","Que nadie te ve cuando cargas el saco.","Pero todo lo que cargaste, después te sostiene."],"post":4},
+{"e":"concierto","m":"coro","l":["Paso a paso, de cero a más,","si hoy me caigo, me vuelvo a parar.","Sin humo, sin cuento, sin nada que ocultar:","de cemento a código, y no voy a parar."],"post":12},
+{"e":"final","m":"habla","l":["Soy Leo. ¿Y tú, desde dónde estás empezando?"],"post":6}
+]}

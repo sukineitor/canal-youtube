@@ -1,0 +1,80 @@
+{
+ "id": "10-tu-web-con-ia",
+ "publicar": "2027-01-04T19:00:00-05:00",
+ "motor": "papel",
+ "tempo": 112,
+ "tono": -2,
+ "gancho": "TU WEB, SIN PROGRAMAR",
+ "miniatura": {
+  "texto": [
+   "TU WEB",
+   "CON IA"
+  ],
+  "set": "cielo"
+ },
+ "titulo": "Crea tu primera web con IA sin saber programar",
+ "descripcion": "Dile qué vendes, a quién y qué quieres que haga la gente. Portada, productos y botón de pedido.\n\n¿Qué vendería tu página? 👇\n\n#shorts #inteligenciaartificial #peru",
+ "etiquetas": [
+  "crear pagina web con ia",
+  "pagina web gratis",
+  "sin programar",
+  "shorts",
+  "inteligencia artificial",
+  "emprendimiento peru"
+ ],
+ "escenas": [
+  {
+   "set": "cielo",
+   "lay": "cara",
+   "panel": null,
+   "texto": "¿No sabes programar? Igual puedes armar tu primera web con inteligencia artificial."
+  },
+  {
+   "set": "rojo",
+   "lay": "panel",
+   "panel": [
+    "chat",
+    "Hazme una página",
+    "¿De qué? 🤔"
+   ],
+   "texto": "No le digas solo: hazme una página. Te va a dar algo genérico."
+  },
+  {
+   "set": "verde",
+   "lay": "panel",
+   "panel": [
+    "lista",
+    "DILE ESTO",
+    [
+     "Qué vendes",
+     "A quién",
+     "Qué debe hacer la gente"
+    ]
+   ],
+   "texto": "Dile qué vendes, a quién, y qué quieres que haga la gente."
+  },
+  {
+   "set": "neon",
+   "lay": "panel",
+   "panel": [
+    "web"
+   ],
+   "texto": "Pide tres partes: portada, productos, y un botón de pedido."
+  },
+  {
+   "set": "rosa",
+   "lay": "movil",
+   "panel": [
+    "webmovil"
+   ],
+   "texto": "Pruébala en tu celular, y corrige una cosa a la vez."
+  },
+  {
+   "set": "cielo",
+   "lay": "cara",
+   "panel": null,
+   "texto": "Así voy aprendiendo yo. ¿Qué vendería tu página?"
+  }
+ ],
+ "musica": 0.55
+}

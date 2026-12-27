@@ -1,0 +1,55 @@
+1
+00:00:00,100 --> 00:00:01,810
+Si toda tu plata está junta,
+
+2
+00:00:01,940 --> 00:00:02,910
+se gasta junta.
+
+3
+00:00:03,100 --> 00:00:05,830
+Sepárala en cuatro sobres: gastos, deudas,
+
+4
+00:00:06,059 --> 00:00:07,389
+ahorro, e inversión.
+
+5
+00:00:07,668 --> 00:00:09,237
+Primero, la comida y la casa.
+
+6
+00:00:09,487 --> 00:00:11,157
+Después, la cuota de la deuda.
+
+7
+00:00:11,407 --> 00:00:12,968
+Y luego el ahorro, aunque sea
+
+8
+00:00:12,968 --> 00:00:13,278
+poco.
+
+9
+00:00:13,593 --> 00:00:15,413
+Cinco soles al día, en treinta
+
+10
+00:00:15,413 --> 00:00:17,443
+días, son ciento cincuenta soles.
+
+11
+00:00:17,736 --> 00:00:19,425
+Y anota todo: lo que entra,
+
+12
+00:00:19,675 --> 00:00:20,326
+y lo que sale.
+
+13
+00:00:20,647 --> 00:00:22,147
+¿Cuál de los cuatro sobres tienes
+
+14
+00:00:22,147 --> 00:00:22,577
+vacío?

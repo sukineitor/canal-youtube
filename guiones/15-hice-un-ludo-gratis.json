@@ -1,0 +1,85 @@
+{
+ "id": "15-hice-un-ludo-gratis",
+ "publicar": "2026-12-29T12:30:00-05:00",
+ "motor": "papel",
+ "tempo": 112,
+ "tono": 0,
+ "gancho": "HICE UN JUEGO GRATIS",
+ "miniatura": {
+  "texto": [
+   "HICE UN",
+   "LUDO GRATIS"
+  ],
+  "set": "neon"
+ },
+ "titulo": "Hice un Ludo de papel con IA y puedes jugarlo gratis",
+ "descripcion": "Juega gratis en ludo-de-papel.netlify.app 🎲\n\nContra robots o con tu familia en el mismo celular. Sin registro, sin recargas y sin apuestas. El dado es justo: cada número sale 1 de cada 6 veces.\n\n¿Quién gana siempre en tu casa? 👇\n\n#shorts #ludo #inteligenciaartificial",
+ "etiquetas": [
+  "ludo",
+  "ludo gratis",
+  "juego gratis",
+  "crear juego con ia",
+  "inteligencia artificial",
+  "shorts",
+  "programar con ia"
+ ],
+ "escenas": [
+  {
+   "set": "neon",
+   "lay": "panel",
+   "panel": [
+    "ludo"
+   ],
+   "texto": "Hice un Ludo de papel, y lo puedes jugar gratis."
+  },
+  {
+   "set": "rosa",
+   "lay": "panel",
+   "panel": [
+    "codigo"
+   ],
+   "texto": "Lo armé con inteligencia artificial. Todo se dibuja con código."
+  },
+  {
+   "set": "rojo",
+   "lay": "panel",
+   "panel": [
+    "dado"
+   ],
+   "texto": "El dado es justo: cada número sale una de cada seis veces, para ti y para el robot."
+  },
+  {
+   "set": "verde",
+   "lay": "panel",
+   "panel": [
+    "lista",
+    "TOTALMENTE GRATIS",
+    [
+     "Sin registro",
+     "Sin recargas",
+     "Sin apuestas"
+    ]
+   ],
+   "texto": "No pide registro, no hay recargas, y no se apuesta nada."
+  },
+  {
+   "set": "cielo",
+   "lay": "panel",
+   "panel": [
+    "ludo"
+   ],
+   "texto": "Juegas contra robots, o con tu familia en el mismo celular."
+  },
+  {
+   "set": "neon",
+   "lay": "panel",
+   "panel": [
+    "direccion",
+    "ludo-de-papel",
+    ".netlify.app"
+   ],
+   "texto": "La dirección está aquí, en pantalla. ¿Quién gana siempre en tu casa?"
+  }
+ ],
+ "musica": 0.55
+}

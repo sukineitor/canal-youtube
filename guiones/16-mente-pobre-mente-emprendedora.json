@@ -1,0 +1,95 @@
+{
+ "id": "16-mente-pobre-mente-emprendedora",
+ "publicar": "2027-01-01T12:30:00-05:00",
+ "motor": "papel",
+ "tempo": 110,
+ "tono": 0,
+ "gancho": "¿GASTAS O CONSTRUYES?",
+ "miniatura": {
+  "texto": [
+   "MENTE",
+   "EMPRENDEDORA"
+  ],
+  "set": "verde"
+ },
+ "titulo": "Mente pobre vs. mente emprendedora con tu dinero",
+ "descripcion": "No depende de cuánto ganas, sino de qué haces primero cuando te pagan.\n\n¿Qué haces primero tú? 👇\n\nContenido educativo, no es asesoría financiera.\n\n#shorts #dinero #emprendimiento",
+ "etiquetas": [
+  "mentalidad emprendedora",
+  "mente pobre",
+  "ahorrar dinero",
+  "emprender",
+  "shorts",
+  "educacion financiera",
+  "finanzas personales peru"
+ ],
+ "escenas": [
+  {
+   "set": "neon",
+   "lay": "cara",
+   "panel": null,
+   "texto": "Mente pobre y mente emprendedora. No depende de cuánto ganas."
+  },
+  {
+   "set": "rojo",
+   "lay": "panel",
+   "panel": [
+    "compara",
+    0,
+    "Primero gasto. Si sobra, ahorro.",
+    "MENTE POBRE"
+   ],
+   "texto": "La mente pobre dice: primero gasto, y si sobra, ahorro."
+  },
+  {
+   "set": "verde",
+   "lay": "panel",
+   "panel": [
+    "compara",
+    1,
+    "Primero separo. Vivo con lo demás.",
+    "EMPRENDEDORA"
+   ],
+   "texto": "La mente emprendedora dice: primero separo, y vivo con lo demás."
+  },
+  {
+   "set": "rosa",
+   "lay": "panel",
+   "panel": [
+    "dos",
+    "APARENTAR",
+    "PRODUCIR"
+   ],
+   "texto": "Una compra para aparentar. La otra compra una herramienta para trabajar."
+  },
+  {
+   "set": "noche",
+   "lay": "panel",
+   "panel": [
+    "cuaderno",
+    [
+     [
+      "Lo que entró",
+      1
+     ],
+     [
+      "Lo que salió",
+      0
+     ],
+     [
+      "Lo que quedó",
+      2
+     ]
+    ]
+   ],
+   "texto": "Y ojo: ganar poco no es tener mente pobre. El problema es no saber a dónde se va tu plata."
+  },
+  {
+   "set": "cielo",
+   "lay": "cara",
+   "panel": null,
+   "texto": "¿Qué haces tú primero, cuando te pagan?"
+  }
+ ],
+ "musica": 0.55
+}

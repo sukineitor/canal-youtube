@@ -1,0 +1,59 @@
+1
+00:00:00,100 --> 00:00:01,870
+Esta web no cobra con tarjeta,
+
+2
+00:00:01,899 --> 00:00:03,410
+y aun así recibe pedidos.
+
+3
+00:00:03,751 --> 00:00:05,551
+El cliente elige, y el carrito
+
+4
+00:00:05,551 --> 00:00:06,121
+suma solo.
+
+5
+00:00:06,437 --> 00:00:07,827
+El truco está en el botón:
+
+6
+00:00:07,897 --> 00:00:09,637
+abre WhatsApp con el pedido ya
+
+7
+00:00:09,637 --> 00:00:09,907
+escrito.
+
+8
+00:00:10,332 --> 00:00:12,092
+El cliente toca enviar, y el
+
+9
+00:00:12,092 --> 00:00:13,481
+asesor recibe todo listo.
+
+10
+00:00:13,643 --> 00:00:14,843
+El pago se coordina en el
+
+11
+00:00:14,843 --> 00:00:15,393
+mismo chat.
+
+12
+00:00:15,672 --> 00:00:17,231
+Para empezar no necesitas un sistema
+
+13
+00:00:17,231 --> 00:00:19,422
+gigante. Necesitas que te puedan comprar.
+
+14
+00:00:19,763 --> 00:00:21,083
+¿Te enseño a hacerla paso a
+
+15
+00:00:21,083 --> 00:00:22,594
+paso? Comenta: web.

@@ -1,0 +1,51 @@
+1
+00:00:00,100 --> 00:00:02,220
+¿No sabes programar? Igual puedes armar
+
+2
+00:00:02,220 --> 00:00:03,970
+tu primera web con inteligencia artificial.
+
+3
+00:00:04,392 --> 00:00:05,913
+No le digas solo: hazme una
+
+4
+00:00:05,913 --> 00:00:07,293
+página. Te va a dar algo
+
+5
+00:00:07,293 --> 00:00:07,802
+genérico.
+
+6
+00:00:08,085 --> 00:00:09,664
+Dile qué vendes, a quién, y
+
+7
+00:00:09,664 --> 00:00:10,794
+qué quieres que haga la gente.
+
+8
+00:00:11,022 --> 00:00:13,862
+Pide tres partes: portada, productos, y
+
+9
+00:00:13,862 --> 00:00:14,752
+un botón de pedido.
+
+10
+00:00:14,898 --> 00:00:16,798
+Pruébala en tu celular, y corrige
+
+11
+00:00:16,798 --> 00:00:17,649
+una cosa a la vez.
+
+12
+00:00:17,952 --> 00:00:19,891
+Así voy aprendiendo yo. ¿Qué vendería
+
+13
+00:00:19,891 --> 00:00:20,282
+tu página?

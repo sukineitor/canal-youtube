@@ -1,0 +1,55 @@
+1
+00:00:00,100 --> 00:00:01,750
+¿Cuánto paga una web con anuncios?
+
+2
+00:00:01,980 --> 00:00:02,629
+Hagamos la cuenta.
+
+3
+00:00:03,012 --> 00:00:04,331
+Se paga por cada mil vistas
+
+4
+00:00:04,331 --> 00:00:06,602
+de anuncio. Eso se llama CPM.
+
+5
+00:00:07,094 --> 00:00:09,275
+Ejemplo: diez mil vistas, a un
+
+6
+00:00:09,275 --> 00:00:10,224
+dólar por cada mil.
+
+7
+00:00:10,487 --> 00:00:11,977
+Diez mil entre mil, por uno:
+
+8
+00:00:12,227 --> 00:00:13,076
+son diez dólares.
+
+9
+00:00:13,497 --> 00:00:15,378
+Ese dólar es un ejemplo. Cambia
+
+10
+00:00:15,378 --> 00:00:17,018
+según el país, el formato y
+
+11
+00:00:17,018 --> 00:00:17,388
+la gente.
+
+12
+00:00:17,687 --> 00:00:20,297
+Por eso, primero visitas, después anuncios.
+
+13
+00:00:20,466 --> 00:00:21,356
+Primero la base.
+
+14
+00:00:21,632 --> 00:00:23,362
+¿Cuántas visitas crees que necesitas?

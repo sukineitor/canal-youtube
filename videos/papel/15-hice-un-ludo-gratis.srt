@@ -1,0 +1,51 @@
+1
+00:00:00,100 --> 00:00:01,600
+Hice un Ludo de papel, y
+
+2
+00:00:01,600 --> 00:00:02,830
+lo puedes jugar gratis.
+
+3
+00:00:02,983 --> 00:00:05,022
+Lo armé con inteligencia artificial. Todo
+
+4
+00:00:05,022 --> 00:00:05,972
+se dibuja con código.
+
+5
+00:00:06,355 --> 00:00:07,995
+El dado es justo: cada número
+
+6
+00:00:07,995 --> 00:00:09,685
+sale una de cada seis veces,
+
+7
+00:00:09,935 --> 00:00:11,144
+para ti y para el robot.
+
+8
+00:00:11,505 --> 00:00:13,515
+No pide registro, no hay recargas,
+
+9
+00:00:13,744 --> 00:00:14,654
+y no se apuesta nada.
+
+10
+00:00:15,015 --> 00:00:16,774
+Juegas contra robots, o con tu
+
+11
+00:00:16,774 --> 00:00:18,045
+familia en el mismo celular.
+
+12
+00:00:18,407 --> 00:00:20,236
+La dirección está aquí, en pantalla.
+
+13
+00:00:20,606 --> 00:00:21,896
+¿Quién gana siempre en tu casa?

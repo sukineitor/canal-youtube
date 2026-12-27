@@ -1,0 +1,16 @@
+// node papel/render.mjs <carpeta> <salida.mp4>  |  --hoja t1,t2,...  (hoja de fotogramas para revisar)
+import {createRequire} from 'module';import {spawn} from 'child_process';import fs from 'fs';import path from 'path';import {fileURLToPath} from 'url';
+const {chromium}=createRequire(import.meta.url)('playwright');const aqui=path.dirname(fileURLToPath(import.meta.url)),raiz=path.dirname(aqui),[dir,sal,hoja,ts]=process.argv.slice(2),FPS=24;
+const linea=JSON.parse(fs.readFileSync(dir+'/linea.json')),mod='papel',gu=JSON.parse(fs.readFileSync(`${raiz}/guiones/${linea.id}.json`)),N=+(process.env.HILOS||4);
+Object.assign(linea,{...gu,escenas:linea.escenas.map((e,i)=>({...gu.escenas[i],ini:e.ini,fin:e.fin,palabras:e.palabras}))});
+const abre=async()=>{const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});const p=await b.newPage();p.on('pageerror',e=>{console.error(e);process.exit(1)});p.on('console',m=>m.type()=='error'&&console.error(m.text()));
+ await p.route('http://x/**',r=>{const f=new URL(r.request().url()).pathname;if(f=='/')return r.fulfill({contentType:'text/html',body:'<script type=module src=/papel/papel.js></script>'});r.fulfill({contentType:f.endsWith('.ttf')?'font/ttf':'text/javascript',body:fs.readFileSync(raiz+f)})});
+ await p.goto('http://x/');await p.waitForFunction(()=>window.cargar);await p.evaluate(l=>cargar(l),linea);p.cierra=()=>b.close();return p};
+const foto=async(p,t,q)=>Buffer.from((await p.evaluate(([t,q])=>cuadro(t,q),[t,q])).split(',')[1],'base64');
+const ff=a=>{const f=spawn('ffmpeg',['-y','-v','error',...a],{stdio:['pipe','inherit','inherit']});return [f,new Promise((r,x)=>f.on('close',c=>c?x(Error('ffmpeg '+c)):r()))]};
+if(hoja=='--mini'){const p=await abre();fs.writeFileSync(sal,Buffer.from((await p.evaluate(()=>miniatura())).split(',')[1],'base64'));await p.cierra()}
+else if(hoja){const p=await abre(),l=ts.split(',').map(Number);const [f,fin]=ff(['-f','image2pipe','-c:v','mjpeg','-i','-','-vf',`scale=${mod=='papel'?300:l.length>1?640:1280}:-1,tile=${mod=='papel'?7:l.length>1?3:1}x${Math.ceil(l.length/(mod=='papel'?7:3))}`,'-frames:v','1',sal]);const a=Date.now();for(const t of l)f.stdin.write(await foto(p,t,.9));f.stdin.end();await fin;console.log('ms/fotograma',(Date.now()-a)/l.length|0);await p.cierra()}
+else{const tot=Math.ceil(linea.dur*FPS),K=16,tam=Math.ceil(tot/K),cola=[...Array(K).keys()];
+ await Promise.all([...Array(N)].map(async()=>{const p=await abre();for(let i;(i=cola.shift())!==undefined;){const o=`${dir}/q${i}.mp4`;if(fs.existsSync(o))continue;const [f,fin]=ff(['-f','image2pipe','-framerate',''+FPS,'-c:v','mjpeg','-i','-','-c:v','libx264','-preset','veryfast','-crf','19','-pix_fmt','yuv420p','-threads','1','-f','mp4',o+'.tmp']);
+  for(let n=i*tam;n<Math.min(tot,(i+1)*tam);n++)if(!f.stdin.write(await foto(p,n/FPS,.93)))await new Promise(r=>f.stdin.once('drain',r));f.stdin.end();await fin;fs.renameSync(o+'.tmp',o);console.log('parte',i)}await p.cierra()}));
+ fs.writeFileSync(dir+'/l.txt',[...Array(K).keys()].map(i=>`file 'q${i}.mp4'`).join('\n'));const [,fin]=ff(['-f','concat','-i',dir+'/l.txt','-i',dir+'/audio.wav','-c:v','copy','-af','loudnorm=I=-14:TP=-1.5:LRA=11','-ar','48000','-c:a','aac','-b:a','224k','-shortest','-movflags','+faststart',sal]);await fin}

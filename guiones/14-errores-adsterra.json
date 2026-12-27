@@ -1,0 +1,97 @@
+{
+ "id": "14-errores-adsterra",
+ "publicar": "2027-01-08T19:00:00-05:00",
+ "motor": "papel",
+ "tempo": 110,
+ "tono": 1,
+ "gancho": "3 ERRORES Y NO COBRAS",
+ "miniatura": {
+  "texto": [
+   "3 ERRORES",
+   "NO COBRAS"
+  ],
+  "set": "rojo"
+ },
+ "titulo": "3 errores que te dejan sin cobrar en Adsterra",
+ "descripcion": "Bots, clics comprados y contenido prohibido. Está en sus términos para editores.\n\nVideo informativo: no es publicidad de Adsterra ni lleva enlace de referido.\n\n¿Cuál no sabías? 👇\n\n#shorts #inteligenciaartificial #peru",
+ "etiquetas": [
+  "adsterra",
+  "errores adsterra",
+  "monetizar pagina web",
+  "shorts",
+  "inteligencia artificial",
+  "emprendimiento peru"
+ ],
+ "escenas": [
+  {
+   "set": "rojo",
+   "lay": "cara",
+   "panel": null,
+   "texto": "Tres errores que te pueden dejar sin cobrar en Adsterra."
+  },
+  {
+   "set": "neon",
+   "lay": "panel",
+   "panel": [
+    "error",
+    "1",
+    "VISITAS CON BOTS",
+    "robot"
+   ],
+   "texto": "Error uno: usar bots para inflar visitas. Está prohibido."
+  },
+  {
+   "set": "rosa",
+   "lay": "panel",
+   "panel": [
+    "error",
+    "2",
+    "PAGAR POR CLICS",
+    "moneda"
+   ],
+   "texto": "Error dos: darle premios a la gente para que haga clic. También prohibido."
+  },
+  {
+   "set": "cielo",
+   "lay": "panel",
+   "panel": [
+    "error",
+    "3",
+    "CONTENIDO PROHIBIDO",
+    "candado"
+   ],
+   "texto": "Error tres: publicar contenido prohibido, como apuestas ilegales o promesas de hacerte rico."
+  },
+  {
+   "set": "rojo",
+   "lay": "panel",
+   "panel": [
+    "cuenta",
+    [
+     [
+      "Tu saldo",
+      "$ ---"
+     ],
+     [
+      "Estado",
+      "RETENIDO"
+     ]
+    ]
+   ],
+   "texto": "Si sospechan algo, te pueden retener el pago."
+  },
+  {
+   "set": "verde",
+   "lay": "cara",
+   "panel": null,
+   "texto": "Mejor poquitas visitas, pero de verdad."
+  },
+  {
+   "set": "cielo",
+   "lay": "cara",
+   "panel": null,
+   "texto": "¿Cuál no sabías?"
+  }
+ ],
+ "musica": 0.55
+}

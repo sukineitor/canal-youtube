@@ -1,0 +1,87 @@
+{
+ "id": "19-antes-de-invertir",
+ "publicar": "2027-01-09T19:00:00-05:00",
+ "motor": "papel",
+ "tempo": 110,
+ "tono": 0,
+ "gancho": "ANTES DE INVERTIR",
+ "miniatura": {
+  "texto": [
+   "ANTES DE",
+   "INVERTIR"
+  ],
+  "set": "cielo"
+ },
+ "titulo": "Antes de invertir, revisa estas 3 cosas",
+ "descripcion": "Ahorro para emergencias, deudas caras y plata que no necesites pronto. Y si te prometen ganancia segura, desconfía.\n\n¿Cuál de las tres te falta? 👇\n\nContenido educativo, no es asesoría financiera.\n\n#shorts #inversion #dinero",
+ "etiquetas": [
+  "invertir desde cero",
+  "como invertir en peru",
+  "inversion principiantes",
+  "estafas",
+  "shorts",
+  "educacion financiera",
+  "finanzas personales peru"
+ ],
+ "escenas": [
+  {
+   "set": "cielo",
+   "lay": "cara",
+   "panel": null,
+   "texto": "¿Quieres invertir? Espera. Primero revisa tres cosas."
+  },
+  {
+   "set": "verde",
+   "lay": "panel",
+   "panel": [
+    "paso",
+    1,
+    "AHORRO DE EMERGENCIA",
+    "chancho",
+    "#2f7d57"
+   ],
+   "texto": "Uno: ten un ahorro para emergencias, así no vendes apurado."
+  },
+  {
+   "set": "rojo",
+   "lay": "panel",
+   "panel": [
+    "paso",
+    2,
+    "PAGA LA DEUDA CARA",
+    "deuda",
+    "#285a9c"
+   ],
+   "texto": "Dos: paga primero la deuda más cara, porque los intereses se siguen sumando."
+  },
+  {
+   "set": "rosa",
+   "lay": "panel",
+   "panel": [
+    "paso",
+    3,
+    "LO QUE NO URGE",
+    "calen"
+   ],
+   "texto": "Tres: invierte solo lo que no necesitas pronto. Porque también puede bajar."
+  },
+  {
+   "set": "noche",
+   "lay": "panel",
+   "panel": [
+    "error",
+    "OJO",
+    "GANANCIA SEGURA",
+    "chancho"
+   ],
+   "texto": "Y si alguien te promete ganancia segura, desconfía. Averigua si está autorizado."
+  },
+  {
+   "set": "cielo",
+   "lay": "cara",
+   "panel": null,
+   "texto": "¿Cuál de las tres te falta a ti?"
+  }
+ ],
+ "musica": 0.55
+}

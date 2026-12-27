@@ -1,0 +1,59 @@
+{
+ "id": "01-de-cemento-a-codigo",
+ "publicar": "2026-12-26T19:00:00-05:00",
+ "tempo": 112,
+ "tono": 0,
+ "gancho": "DE LA OBRA AL CÓDIGO",
+ "miniatura": {
+  "dibujo": "obra",
+  "t": 1.6,
+  "texto": [
+   "DEL CEMENTO",
+   "AL CÓDIGO"
+  ]
+ },
+ "titulo": "Cargaba cemento. Hoy programo con IA",
+ "descripcion": "Sin oficina y sin equipo gigante: obra, afiliados, pollería, máquinas en la calle y ahora software.\n\n¿Tú desde dónde estás empezando? Te leo 👇\n\n#shorts #emprendimiento #peru",
+ "etiquetas": [
+  "historia real",
+  "programar con ia",
+  "shorts",
+  "emprender desde cero",
+  "emprendimiento peru"
+ ],
+ "escenas": [
+  {
+   "dibujo": "obra",
+   "texto": "Yo no empecé con una oficina. Empecé cargando cemento."
+  },
+  {
+   "dibujo": "muro",
+   "texto": "En la obra todo sube igual: ladrillo por ladrillo."
+  },
+  {
+   "dibujo": "afiliados",
+   "texto": "Probé con afiliados, buscando otra entrada."
+  },
+  {
+   "dibujo": "polleria",
+   "texto": "Levanté una pollería."
+  },
+  {
+   "dibujo": "maquina",
+   "texto": "Puse máquinas en la calle."
+  },
+  {
+   "dibujo": "codigo",
+   "texto": "Y ahora estudio ingeniería de software con inteligencia artificial."
+  },
+  {
+   "dibujo": "humo",
+   "texto": "No vengo a venderte humo. Nadie se hace rico de la noche a la mañana."
+  },
+  {
+   "dibujo": "cierre",
+   "texto": "Esto es la chamba real, contada desde cero. ¿Tú desde dónde empiezas?",
+   "rotulo": "DESDE CERO"
+  }
+ ]
+}

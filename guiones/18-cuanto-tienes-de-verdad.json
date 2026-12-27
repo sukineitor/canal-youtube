@@ -1,0 +1,97 @@
+{
+ "id": "18-cuanto-tienes-de-verdad",
+ "publicar": "2027-01-05T12:30:00-05:00",
+ "motor": "papel",
+ "tempo": 110,
+ "tono": 0,
+ "gancho": "¿CUÁNTO TIENES DE VERDAD?",
+ "miniatura": {
+  "texto": [
+   "¿CUÁNTO",
+   "TIENES?"
+  ],
+  "set": "rosa"
+ },
+ "titulo": "Tienes S/ 1000 en la mano, pero ¿cuánto es tuyo?",
+ "descripcion": "Tu patrimonio es lo que tienes menos lo que debes. Haz tu resta hoy.\n\n¿Te salió positivo o negativo? 👇\n\nContenido educativo, no es asesoría financiera.\n\n#shorts #deudas #dinero",
+ "etiquetas": [
+  "patrimonio",
+  "deudas",
+  "como salir de deudas",
+  "dinero",
+  "shorts",
+  "educacion financiera",
+  "finanzas personales peru"
+ ],
+ "escenas": [
+  {
+   "set": "rosa",
+   "lay": "cara",
+   "panel": null,
+   "texto": "Tienes mil soles en la mano. ¿Cuánto es tuyo de verdad?"
+  },
+  {
+   "set": "neon",
+   "lay": "panel",
+   "panel": [
+    "cuenta",
+    [
+     [
+      "Tienes",
+      "S/ 1000"
+     ],
+     [
+      "Debes",
+      "S/ 700"
+     ]
+    ]
+   ],
+   "texto": "Si debes setecientos, lo tuyo son trescientos."
+  },
+  {
+   "set": "verde",
+   "lay": "panel",
+   "panel": [
+    "cuenta",
+    [
+     [
+      "Tienes − debes",
+      "S/ 300"
+     ],
+     [
+      "Se llama",
+      "PATRIMONIO"
+     ]
+    ]
+   ],
+   "texto": "Esa resta se llama patrimonio: lo que tienes, menos lo que debes."
+  },
+  {
+   "set": "cielo",
+   "lay": "panel",
+   "panel": [
+    "dos",
+    "SOLO QUITA",
+    "PUEDE AYUDAR"
+   ],
+   "texto": "Una deuda para aparentar solo te quita. Una deuda para trabajar puede ayudar."
+  },
+  {
+   "set": "rojo",
+   "lay": "panel",
+   "panel": [
+    "balanza",
+    "LO QUE DEJA",
+    "LA CUOTA"
+   ],
+   "texto": "Pero solo si lo que te deja alcanza para pagar la cuota."
+  },
+  {
+   "set": "rosa",
+   "lay": "cara",
+   "panel": null,
+   "texto": "Haz tu resta hoy. ¿Te salió positivo, o negativo?"
+  }
+ ],
+ "musica": 0.55
+}
