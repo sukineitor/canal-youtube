@@ -62,6 +62,32 @@ def mezcla(g,esc,vz,t,out,papel=False):
     q=np.arange(int(.22*SR))/SR;bombo=np.sin(2*np.pi*(48*q+7*(1-np.exp(-q*30))))*np.exp(-q*16)
     h=np.diff(rng.normal(size=int(.05*SR)+1))*np.exp(-np.arange(int(.05*SR))/SR*90)
     acordes=[[57,60,64,67],[53,57,60,64],[48,55,60,64],[55,59,62,65]];b=0
+    est=g.get('estilo',0)  # cada tanda usa otra base para que los videos no suenen iguales
+    if est:
+        AC={1:[[60,64,67,71],[57,60,64,69],[62,65,69,72],[55,59,62,67]],2:[[57,60,64],[55,59,62],[53,57,60],[52,56,59]],3:[[62,66,69,73],[59,62,66,69],[64,67,71,74],[57,61,64,67]]}[est]
+        def pulsa(k,d):
+            q=np.arange(int(d*SR))/SR;return sum(np.sin(2*np.pi*f(k)*j*q)*np.exp(-q*(5+3*j))/j for j in(1,2,3,4))*np.minimum(1,q*400)
+        def bajo(k,d):
+            q=np.arange(int(d*SR))/SR;return np.tanh(2*np.sin(2*np.pi*f(k)*q))*np.exp(-q*4)*np.minimum(1,q*200)*.7
+        gui=np.convolve(rng.normal(size=int(.11*SR)),[1,-1],'same')*np.exp(-np.arange(int(.11*SR))/SR*34)
+        while b*beat<t:
+            c=AC[(b//4)%4];p=b%4;T0=b*beat
+            if est==1:  # marimba saltarina
+                for j,o in enumerate([0,2,1,3]):pon(pulsa(c[(j+p)%4]+12*(j==3),.5),T0+j*beat/4,.085)
+                if p in(0,3):pon(bajo(c[0]-24,.5),T0,.2)
+                if p%2==0:pon(bombo,T0,.36)
+                pon(h,T0+beat/2,.06)
+            elif est==2:  # aire de cumbia: bajo 1-3-4, güiro y acordes a contratiempo
+                if p in(0,2,3):pon(bajo(c[0 if p==0 else 1 if p==2 else 2]-24,.45),T0,.23)
+                for k in c:pon(pulsa(k+12,.25),T0+beat/2,.055)
+                pon(gui,T0,.035);pon(gui[:len(gui)//2],T0+beat/2,.03);pon(gui[:len(gui)//2],T0+beat*.75,.025)
+                if p%2==0:pon(bombo,T0,.38)
+            else:  # guitarra tranquila
+                pon(pulsa(c[p]-12*(p==0),1.4),T0,.12);pon(pulsa(c[(p+2)%4]+12,1.),T0+beat/2,.07)
+                if p==0:pon(tecla(c[0]-12,3),T0,.08)
+                if p==2:pon(h,T0,.07)
+            b+=1
+        b=10**9
     while b*beat<t:
         c=acordes[(b//4)%4];p=b%4
         if p==0:[pon(tecla(k,3.2),b*beat+j*.02,.10) for j,k in enumerate(c)]

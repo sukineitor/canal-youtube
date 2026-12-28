@@ -60,3 +60,12 @@ Objetos para shorts: `ludo`, `dado`, `direccion` (dos trozos de la dirección).
 
 ## Repositorio
 https://github.com/sukineitor/canal-youtube. Trátalo siempre como público: nada de claves, montos, notas privadas ni datos de clientes.
+
+## Variar para que no parezca hecho en serie
+
+YouTube no monetiza lo repetitivo o de plantilla. En cada tanda:
+
+- `"estilo"` cambia la base musical: 0 piano suave, 1 marimba, 2 aire de cumbia, 3 guitarra. No repitas el mismo dos días seguidos.
+- Fondos nuevos: `andes` y `mercado`. Paneles nuevos: `yapeo`, `movs`, `igual`, `codigo6`, `llave`, `reparte`, `capasweb`, `afiche`, `meses`, `cliente`.
+- Agrega dibujos propios del tema y cambia el orden de las escenas.
+- Si al renderizar sale `CHOQUE de clave`, dos dibujos distintos usan el mismo nombre: cámbialo antes de seguir. Revisa también fotogramas del MP4 final, no solo la hoja previa.

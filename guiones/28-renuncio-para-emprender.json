@@ -1,0 +1,83 @@
+{
+ "id": "28-renuncio-para-emprender",
+ "publicar": "2027-01-10T12:30:00-05:00",
+ "motor": "papel",
+ "estilo": 3,
+ "tempo": 104,
+ "tono": 2,
+ "musica": 0.6,
+ "gancho": "¿RENUNCIO O NO?",
+ "miniatura": {
+  "texto": [
+   "¿RENUNCIO",
+   "O ESPERO?"
+  ],
+  "set": "obra"
+ },
+ "titulo": "¿Renunciar para emprender? Primero responde esto",
+ "descripcion": "3 preguntas antes de renunciar:\n1. ¿Ya te compró alguien que no es tu familia?\n2. ¿Cuántos meses vives sin sueldo? Ahorro ÷ gasto del mes.\n3. ¿Puedes probarlo primero en tus ratos libres?\n\nEjemplo: S/ 3000 ÷ S/ 1000 = 3 meses.\n\n¿Tú qué harías? 👇\n\n#shorts #emprender #trabajo",
+ "etiquetas": [
+  "renunciar para emprender",
+  "emprender desde cero",
+  "negocio propio",
+  "chamba",
+  "shorts",
+  "emprendimiento peru"
+ ],
+ "escenas": [
+  {
+   "set": "obra",
+   "lay": "cara",
+   "panel": null,
+   "texto": "¿Quieres renunciar para emprender? Primero, tres preguntas.",
+   "casco": true
+  },
+  {
+   "set": "calle",
+   "lay": "panel",
+   "panel": [
+    "cliente"
+   ],
+   "texto": "Uno: ¿ya te compró alguien que no es tu familia, ni tu amigo?",
+   "casco": true
+  },
+  {
+   "set": "cielo",
+   "lay": "panel",
+   "panel": [
+    "meses"
+   ],
+   "texto": "Dos: ¿cuántos meses vives sin sueldo? Tres mil de ahorro, entre mil de gasto, son tres meses.",
+   "casco": true
+  },
+  {
+   "set": "noche",
+   "lay": "panel",
+   "panel": [
+    "paso",
+    "3",
+    "PRUÉBALO PRIMERO",
+    "calen",
+    "#33457f"
+   ],
+   "texto": "Tres: ¿puedes probarlo primero de noche, o los domingos?",
+   "casco": true
+  },
+  {
+   "set": "obra",
+   "lay": "panel",
+   "panel": [
+    "casa"
+   ],
+   "texto": "No es miedo. Es hacer la base antes que la pared.",
+   "casco": true
+  },
+  {
+   "set": "obra",
+   "lay": "cara",
+   "panel": null,
+   "texto": "¿Tú qué harías: renuncias, o esperas?",
+   "casco": true
+  }
+ ]
+}

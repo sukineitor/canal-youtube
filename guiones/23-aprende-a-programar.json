@@ -1,0 +1,93 @@
+{
+ "id": "23-aprende-a-programar",
+ "publicar": "2027-01-04T12:30:00-05:00",
+ "motor": "papel",
+ "estilo": 1,
+ "tempo": 108,
+ "tono": 2,
+ "musica": 0.6,
+ "gancho": "PROGRAMA DESDE CERO",
+ "miniatura": {
+  "texto": [
+   "PROGRAMA",
+   "DESDE CERO"
+  ],
+  "set": "andes"
+ },
+ "titulo": "¿Quieres programar y no sabes por dónde empezar?",
+ "descripcion": "1. Elige una cosa pequeña para crear.\n2. Aprende HTML (las piezas), CSS (la pinta) y JavaScript (lo que se mueve).\n3. Media hora al día. Curso gratis y en español: freecodecamp.org/espanol\n4. Pídele a la IA que te explique, no solo que te lo haga.\n\n¿Qué te gustaría crear primero? 👇\n\n#shorts #programacion #aprenderaprogramar",
+ "etiquetas": [
+  "aprender a programar",
+  "programar desde cero",
+  "html css javascript",
+  "curso gratis de programacion",
+  "inteligencia artificial",
+  "shorts"
+ ],
+ "escenas": [
+  {
+   "set": "andes",
+   "lay": "cara",
+   "panel": null,
+   "texto": "¿Quieres programar, y no sabes por dónde empezar? Mira."
+  },
+  {
+   "set": "cielo",
+   "lay": "panel",
+   "panel": [
+    "cuaderno",
+    [
+     [
+      "Mis pedidos",
+      1
+     ],
+     [
+      "Mi catálogo",
+      1
+     ],
+     [
+      "Algo pequeño",
+      2
+     ]
+    ]
+   ],
+   "texto": "Uno: elige una cosa pequeña para crear. Una lista de pedidos, por ejemplo."
+  },
+  {
+   "set": "verde",
+   "lay": "panel",
+   "panel": [
+    "capasweb"
+   ],
+   "texto": "Dos: aprende tres cosas. HTML pone las piezas, CSS las pinta, y JavaScript las mueve."
+  },
+  {
+   "set": "noche",
+   "lay": "panel",
+   "panel": [
+    "paso",
+    "3",
+    "MEDIA HORA AL DÍA",
+    "libro",
+    "#2f6d8f"
+   ],
+   "texto": "Tres: media hora al día. Hay cursos gratis en español, como freeCodeCamp."
+  },
+  {
+   "set": "neon",
+   "lay": "panel",
+   "panel": [
+    "chat",
+    "Explícame esta línea como si tuviera 10 años",
+    "¡Claro! Imagina una caja…"
+   ],
+   "texto": "Y pídele a la inteligencia artificial que te explique, no solo que te lo haga."
+  },
+  {
+   "set": "andes",
+   "lay": "cara",
+   "panel": null,
+   "texto": "¿Qué te gustaría crear primero?"
+  }
+ ]
+}

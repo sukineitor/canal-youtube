@@ -121,29 +121,39 @@ Todos a las 7:00 p. m., hora de Perú. Es un punto de partida: tu canal aún no 
 
 ## Programación vigente (papel y voz nueva, desde el 27 dic)
 
-| Sale (Perú) | Short |
-|---|---|
-| 2026-12-27 19:00 | Tres chambas en un solo día (así es mi rutina) |
-| 2026-12-28 19:00 | La construcción me enseñó a programar |
-| 2026-12-29 12:30 | Hice un Ludo de papel con IA y puedes jugarlo gratis |
-| 2026-12-29 19:00 | ¿Vender perfumes sin tener un local? Lo estoy probando |
-| 2026-12-30 19:00 | Programé juegos de azar: por esto siempre gana la casa |
-| 2026-12-31 12:30 | Haz una web que recibe pedidos por WhatsApp (paso a paso) |
-| 2026-12-31 19:00 | El truco para vender por WhatsApp con una web simple |
-| 2027-01-01 12:30 | Mente pobre vs. mente emprendedora con tu dinero |
-| 2027-01-01 19:00 | La IA escribe el código. Entonces, ¿qué hago yo? |
-| 2027-01-02 19:00 | Este video lo hice con IA, así fue (5 pasos) |
-| 2027-01-03 12:30 | Organiza tu dinero en 4 sobres (aunque ganes poco) |
-| 2027-01-03 19:00 | Le estás pidiendo mal a la IA (haz esto) |
-| 2027-01-04 19:00 | Crea tu primera web con IA sin saber programar |
-| 2027-01-05 12:30 | Tienes S/ 1000 en la mano, pero ¿cuánto es tuyo? |
-| 2027-01-05 19:00 | Pon tu página web en internet gratis (3 pasos) |
-| 2027-01-06 19:00 | Cómo poner anuncios en tu web con Adsterra |
-| 2027-01-07 19:00 | ¿Cuánto paga una web con anuncios? La cuenta clara |
-| 2027-01-08 19:00 | 3 errores que te dejan sin cobrar en Adsterra |
-| 2027-01-09 19:00 | Antes de invertir, revisa estas 3 cosas |
-| 2027-01-10 19:00 | Hice una app con IA para entender mi canal de YouTube |
+Del 1 al 10 de enero: 2 al día (12:30 y 19:00), como prueba. El sábado 9 se decide con datos si sigue.
+
+| Sale (Perú) | N.º | Short |
+|---|---|---|
+| 2026-12-27 19:00 | 02 | Tres chambas en un solo día (así es mi rutina) |
+| 2026-12-28 19:00 | 03 | La construcción me enseñó a programar |
+| 2026-12-29 12:30 | 15 | Hice un Ludo de papel con IA y puedes jugarlo gratis |
+| 2026-12-29 19:00 | 04 | ¿Vender perfumes sin tener un local? Lo estoy probando |
+| 2026-12-30 19:00 | 05 | Programé juegos de azar: por esto siempre gana la casa |
+| 2026-12-31 12:30 | 20 | Haz una web que recibe pedidos por WhatsApp (paso a paso) |
+| 2026-12-31 19:00 | 06 | El truco para vender por WhatsApp con una web simple |
+| 2027-01-01 12:30 | 16 | Mente pobre vs. mente emprendedora con tu dinero |
+| 2027-01-01 19:00 | 07 | La IA escribe el código. Entonces, ¿qué hago yo? |
+| 2027-01-02 12:30 | 22 | “Ya te yapeé”: así te engañan con un pago falso |
+| 2027-01-02 19:00 | 08 | Este video lo hice con IA, así fue (5 pasos) |
+| 2027-01-03 12:30 | 17 | Organiza tu dinero en 4 sobres (aunque ganes poco) |
+| 2027-01-03 19:00 | 09 | Le estás pidiendo mal a la IA (haz esto) |
+| 2027-01-04 12:30 | 23 | ¿Quieres programar y no sabes por dónde empezar? |
+| 2027-01-04 19:00 | 10 | Crea tu primera web con IA sin saber programar |
+| 2027-01-05 12:30 | 18 | Tienes S/ 1000 en la mano, pero ¿cuánto es tuyo? |
+| 2027-01-05 19:00 | 11 | Pon tu página web en internet gratis (3 pasos) |
+| 2027-01-06 12:30 | 24 | Vendes a S/ 10. ¿Cuánto ganas de verdad? |
+| 2027-01-06 19:00 | 12 | Cómo poner anuncios en tu web con Adsterra |
+| 2027-01-07 12:30 | 25 | Cómo cobrar un fiado sin pelear (copia el mensaje) |
+| 2027-01-07 19:00 | 13 | ¿Cuánto paga una web con anuncios? La cuenta clara |
+| 2027-01-08 12:30 | 26 | Tu anuncio no vende por esto (arréglalo con IA) |
+| 2027-01-08 19:00 | 14 | 3 errores que te dejan sin cobrar en Adsterra |
+| 2027-01-09 12:30 | 27 | Así te roban el WhatsApp (y cómo evitarlo hoy) |
+| 2027-01-09 19:00 | 19 | Antes de invertir, revisa estas 3 cosas |
+| 2027-01-10 12:30 | 28 | ¿Renunciar para emprender? Primero responde esto |
+| 2027-01-10 19:00 | 21 | Hice una app con IA para entender mi canal de YouTube |
 
 Subidos a YouTube en su versión nueva: 02 0blvU8_g1AI, 03 CkVCvMqmGA4, 04 DomYTrSHf1I, 05 5YWIcQupDl0, 06 w-_FO0E18OE (27 dic).
 28 dic: 15 Q4rKJicXC90, 07 tvkBfRXEvGM, 08 Y9g_qPPx9Do, 09 Zx0KrFRKRa8, 10 6Y98BrxdscM.
-Faltan: 29 dic: 20, 16, 11, 12, 13. 30 dic: 14, 17, 18, 19, 21.
+Corregidos (fondo roto): 04 y 06 se vuelven a subir y los anteriores quedan en privado sin fecha.
+Faltan: 29 dic: 04, 06, 20, 16, 11. 30 dic: 17, 12, 18, 13, 14. 2 ene: 22, 23, 24, 25, 19. 3 ene: 26, 27, 28, 21.

@@ -1,0 +1,111 @@
+{
+ "id": "25-cobra-sin-pelear",
+ "publicar": "2027-01-07T12:30:00-05:00",
+ "motor": "papel",
+ "estilo": 3,
+ "tempo": 92,
+ "tono": 0,
+ "musica": 0.6,
+ "gancho": "TE DEBEN Y NO PAGAN",
+ "miniatura": {
+  "texto": [
+   "COBRA SIN",
+   "PELEAR"
+  ],
+  "set": "calle"
+ },
+ "titulo": "Cómo cobrar un fiado sin pelear (copia el mensaje)",
+ "descripcion": "Copia y pega:\n\n“Hola, [nombre]. Quedaron S/ [monto] del [día]. ¿Me pagas hoy o el [día]?”\n\nMonto, fecha y dos opciones. Y desde hoy, todo fiado se anota.\n\n¿Tú fías o ya no? 👇\n\n#shorts #negocios #emprendimiento",
+ "etiquetas": [
+  "como cobrar una deuda",
+  "fiado",
+  "negocio",
+  "mensaje para cobrar",
+  "bodega",
+  "shorts",
+  "emprendimiento peru"
+ ],
+ "escenas": [
+  {
+   "set": "calle",
+   "lay": "cara",
+   "panel": null,
+   "texto": "¿Te deben plata, y te da vergüenza cobrar? Usa este mensaje."
+  },
+  {
+   "set": "rojo",
+   "lay": "panel",
+   "panel": [
+    "compara",
+    0,
+    "Oye, ¿cuándo me pagas?",
+    "ASÍ NO"
+   ],
+   "texto": "Así no: oye, ¿cuándo me pagas? Te van a decir: mañana."
+  },
+  {
+   "set": "rosa",
+   "lay": "movil",
+   "panel": [
+    "enlace",
+    [
+     [
+      "Quedaron 50 soles del sábado",
+      1
+     ],
+     [
+      "¿Hoy o el viernes?",
+      1
+     ],
+     [
+      "El viernes, fijo",
+      0
+     ]
+    ]
+   ],
+   "texto": "Así sí: hola, Carlos. Quedaron cincuenta soles del sábado. ¿Me pagas hoy, o el viernes?"
+  },
+  {
+   "set": "andes",
+   "lay": "panel",
+   "panel": [
+    "lista",
+    "LA FÓRMULA",
+    [
+     "El monto",
+     "La fecha",
+     "Dos opciones"
+    ]
+   ],
+   "texto": "Dices el monto, la fecha, y das dos opciones."
+  },
+  {
+   "set": "verde",
+   "lay": "panel",
+   "panel": [
+    "cuaderno",
+    [
+     [
+      "Nombre",
+      1
+     ],
+     [
+      "Cuánto debe",
+      1
+     ],
+     [
+      "Día de pago",
+      1
+     ]
+    ]
+   ],
+   "texto": "Y desde hoy, todo fiado se anota: nombre, monto, y día de pago."
+  },
+  {
+   "set": "calle",
+   "lay": "cara",
+   "panel": null,
+   "texto": "¿Tú fías en tu negocio, o ya no?"
+  }
+ ]
+}

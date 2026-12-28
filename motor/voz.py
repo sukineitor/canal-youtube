@@ -8,7 +8,7 @@ import audio
 SR=audio.SR=24000
 from qwen_tts import Qwen3TTSModel
 from faster_whisper import WhisperModel
-DICE={'iPhone':'áifon','index.html':'índex punto hache te eme ele','CPM':'ce pe eme','Netlify':'Nétlifai','Kova Store':'Kova Estor'}
+DICE={'JavaScript':'yávascript','freeCodeCamp':'fri coud camp','HTML':'hache te eme ele','CSS':'ce ese ese','PIN':'pin','iPhone':'áifon','index.html':'índex punto hache te eme ele','CPM':'ce pe eme','Netlify':'Nétlifai','Kova Store':'Kova Estor'}
 liso=lambda w:re.sub(r'\W','',''.join(c for c in unicodedata.normalize('NFD',w.lower()) if unicodedata.category(c)!='Mn'))
 def corta(x,um=.012):
     k=np.where(np.abs(x)>um)[0];i=max(0,k[0]-int(.05*SR));y=x[i:k[-1]+int(.09*SR)].copy();r=int(.008*SR);y[:r]*=np.linspace(0,1,r);y[-r:]*=np.linspace(1,0,r);return y

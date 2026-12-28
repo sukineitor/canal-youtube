@@ -1,0 +1,86 @@
+{
+ "id": "22-yapeo-falso",
+ "publicar": "2027-01-02T12:30:00-05:00",
+ "motor": "papel",
+ "estilo": 2,
+ "tempo": 96,
+ "tono": 0,
+ "musica": 0.6,
+ "gancho": "¿SÍ TE YAPEARON?",
+ "miniatura": {
+  "texto": [
+   "YAPEO",
+   "FALSO"
+  ],
+  "set": "mercado"
+ },
+ "titulo": "“Ya te yapeé”: así te engañan con un pago falso",
+ "descripcion": "Antes de entregar:\n1. Abre TU Yape y busca el pago en tus movimientos.\n2. Compara el código de seguridad de 3 números.\n3. Si no aparece, no entregues.\n\nUna captura no es un pago. ¿Ya te pasó? 👇\n\n#shorts #yape #emprendimiento",
+ "etiquetas": [
+  "yape falso",
+  "yape",
+  "estafa yape",
+  "negocio peru",
+  "vender",
+  "shorts",
+  "emprendimiento peru"
+ ],
+ "escenas": [
+  {
+   "set": "mercado",
+   "lay": "cara",
+   "panel": null,
+   "texto": "“Ya te yapeé”, y te enseñan la pantalla. ¿Seguro que llegó?",
+   "mandil": true
+  },
+  {
+   "set": "rojo",
+   "lay": "panel",
+   "panel": [
+    "yapeo"
+   ],
+   "texto": "Ojo: una captura se puede editar, y hay aplicaciones que imitan el pago.",
+   "mandil": true
+  },
+  {
+   "set": "mercado",
+   "lay": "movil",
+   "panel": [
+    "movs"
+   ],
+   "texto": "Antes de entregar, abre tu propio Yape, y busca el pago en tus movimientos.",
+   "mandil": true
+  },
+  {
+   "set": "neon",
+   "lay": "panel",
+   "panel": [
+    "igual"
+   ],
+   "texto": "Mira también el código de seguridad. El suyo y el tuyo deben ser iguales.",
+   "mandil": true
+  },
+  {
+   "set": "pollo",
+   "lay": "panel",
+   "panel": [
+    "lista",
+    "SIN PAGO, NO SALE",
+    [
+     "Míralo en tu Yape",
+     "Compara el código",
+     "Recién entrega"
+    ]
+   ],
+   "texto": "Si te dice que está demorando, espera. Si no está en tu celular, no entregues.",
+   "mandil": true
+  },
+  {
+   "set": "mercado",
+   "lay": "cara",
+   "panel": null,
+   "texto": "Mándale esto a alguien que vende. ¿Ya te pasó?",
+   "mandil": true
+  }
+ ]
+}

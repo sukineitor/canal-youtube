@@ -1,0 +1,120 @@
+{
+ "id": "24-cuanto-ganas-por-plato",
+ "publicar": "2027-01-06T12:30:00-05:00",
+ "motor": "papel",
+ "estilo": 2,
+ "tempo": 100,
+ "tono": 3,
+ "musica": 0.6,
+ "gancho": "VENDES, ¿PERO GANAS?",
+ "miniatura": {
+  "texto": [
+   "¿CUÁNTO",
+   "GANAS?"
+  ],
+  "set": "pollo"
+ },
+ "titulo": "Vendes a S/ 10. ¿Cuánto ganas de verdad?",
+ "descripcion": "La cuenta (números de ejemplo):\nPrecio S/ 10\n− Comida S/ 6\n− Gas, bolsa y pasaje S/ 1.50\n= Te quedan S/ 2.50, y falta pagar tu tiempo.\n\nHaz la tuya. ¿Cuánto te queda por venta? 👇\n\n#shorts #negocios #emprendimiento",
+ "etiquetas": [
+  "como calcular ganancia",
+  "poner precios",
+  "negocio de comida",
+  "emprender",
+  "shorts",
+  "emprendimiento peru"
+ ],
+ "escenas": [
+  {
+   "set": "pollo",
+   "lay": "cara",
+   "panel": null,
+   "texto": "Vendes un plato a diez soles. ¿Cuánto ganas de verdad?",
+   "mandil": true
+  },
+  {
+   "set": "mercado",
+   "lay": "panel",
+   "panel": [
+    "reparte",
+    [
+     [
+      "Comida",
+      "− S/ 6"
+     ]
+    ],
+    "¿GANAS S/ 4?"
+   ],
+   "texto": "La comida te costó seis soles. Entonces ganas cuatro, ¿no?",
+   "mandil": true
+  },
+  {
+   "set": "rojo",
+   "lay": "panel",
+   "panel": [
+    "reparte",
+    [
+     [
+      "Comida",
+      "− S/ 6"
+     ],
+     [
+      "Gas, bolsa, pasaje",
+      "− S/ 1.50"
+     ]
+    ]
+   ],
+   "texto": "No. Falta el gas, la bolsa y el pasaje. Un sol cincuenta más.",
+   "mandil": true
+  },
+  {
+   "set": "verde",
+   "lay": "panel",
+   "panel": [
+    "cuenta",
+    [
+     [
+      "Te queda",
+      "S/ 2.50"
+     ],
+     [
+      "y todavía falta",
+      "TU TIEMPO"
+     ]
+    ]
+   ],
+   "texto": "Te quedan dos soles cincuenta. Y todavía falta pagar tu tiempo.",
+   "mandil": true
+  },
+  {
+   "set": "cielo",
+   "lay": "panel",
+   "panel": [
+    "cuaderno",
+    [
+     [
+      "Ingredientes",
+      1
+     ],
+     [
+      "Gas y bolsas",
+      1
+     ],
+     [
+      "Mi tiempo",
+      1
+     ]
+    ]
+   ],
+   "texto": "Por eso, antes de poner el precio, anota todo lo que gastas.",
+   "mandil": true
+  },
+  {
+   "set": "pollo",
+   "lay": "cara",
+   "panel": null,
+   "texto": "Es solo un ejemplo. Haz tu cuenta. ¿Cuánto te queda a ti?",
+   "mandil": true
+  }
+ ]
+}

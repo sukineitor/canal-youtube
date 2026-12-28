@@ -1,0 +1,84 @@
+{
+ "id": "26-cartel-con-ia",
+ "publicar": "2027-01-08T12:30:00-05:00",
+ "motor": "papel",
+ "estilo": 1,
+ "tempo": 116,
+ "tono": -2,
+ "musica": 0.6,
+ "gancho": "¿TU ANUNCIO NO VENDE?",
+ "miniatura": {
+  "texto": [
+   "ANUNCIO",
+   "QUE VENDE"
+  ],
+  "set": "neon"
+ },
+ "titulo": "Tu anuncio no vende por esto (arréglalo con IA)",
+ "descripcion": "Copia este pedido:\n“Escribe un anuncio corto para WhatsApp. Vendo [producto] a [precio] en [lugar]. Atiendo de [hora] a [hora]. Me piden por [medio]. Que se lea en 5 segundos.”\n\nRevisa siempre el precio y el número antes de publicar.\n\n¿Qué vendes tú? 👇\n\n#shorts #inteligenciaartificial #emprendimiento",
+ "etiquetas": [
+  "anuncio con ia",
+  "como vender por whatsapp",
+  "publicidad con inteligencia artificial",
+  "prompts",
+  "marketing",
+  "shorts",
+  "emprendimiento peru"
+ ],
+ "escenas": [
+  {
+   "set": "neon",
+   "lay": "cara",
+   "panel": null,
+   "texto": "¿Tu anuncio no vende? Mira este cambio."
+  },
+  {
+   "set": "rojo",
+   "lay": "panel",
+   "panel": [
+    "afiche",
+    0
+   ],
+   "texto": "Antes: se vende pollo. No dice el precio, ni dónde, ni hasta qué hora."
+  },
+  {
+   "set": "noche",
+   "lay": "panel",
+   "panel": [
+    "chat",
+    "Hazme un anuncio: producto, precio, lugar y hora",
+    "¡Listo! Combo familiar…"
+   ],
+   "texto": "Dile a la inteligencia artificial qué vendes, el precio, el lugar, y el horario."
+  },
+  {
+   "set": "mercado",
+   "lay": "panel",
+   "panel": [
+    "afiche",
+    1
+   ],
+   "texto": "Después: combo familiar, treinta y cinco soles, hasta las diez. Pide por WhatsApp."
+  },
+  {
+   "set": "rosa",
+   "lay": "panel",
+   "panel": [
+    "lista",
+    "ANTES DE PUBLICAR",
+    [
+     "Precio correcto",
+     "Número correcto",
+     "Se lee rápido"
+    ]
+   ],
+   "texto": "Pero revisa el precio y el número, porque a veces se equivoca."
+  },
+  {
+   "set": "neon",
+   "lay": "cara",
+   "panel": null,
+   "texto": "Cuéntame qué vendes, y te ayudo con una frase."
+  }
+ ]
+}
