@@ -145,3 +145,5 @@ Todos a las 7:00 p. m., hora de Perú. Es un punto de partida: tu canal aún no 
 | 2027-01-10 19:00 | Hice una app con IA para entender mi canal de YouTube |
 
 Subidos a YouTube en su versión nueva: 02 0blvU8_g1AI, 03 CkVCvMqmGA4, 04 DomYTrSHf1I, 05 5YWIcQupDl0, 06 w-_FO0E18OE (27 dic).
+28 dic: 15 Q4rKJicXC90, 07 tvkBfRXEvGM, 08 Y9g_qPPx9Do, 09 Zx0KrFRKRa8, 10 6Y98BrxdscM.
+Faltan: 29 dic: 20, 16, 11, 12, 13. 30 dic: 14, 17, 18, 19, 21.
