@@ -1,0 +1,77 @@
+{
+ "id": "29-reto-7-dias",
+ "publicar": "2027-01-04T12:30:00-05:00",
+ "motor": "papel",
+ "musica": 0.6,
+ "estilo": 1,
+ "tempo": 112,
+ "tono": 2,
+ "gancho": "RETO DE 7 DÍAS",
+ "miniatura": {
+  "texto": [
+   "RETO DE",
+   "7 DÍAS"
+  ],
+  "set": "verde"
+ },
+ "titulo": "Reto de ahorro: 7 días, 28 monedas. ¿Te apuntas?",
+ "descripcion": "Día 1: guardas 1 moneda. Día 2: 2. Día 3: 3… Día 7: 7.\n1+2+3+4+5+6+7 = 28 monedas en una semana.\n\nUsa la moneda que puedas, del valor que puedas.\n\nComenta ME APUNTO y cuéntame cómo vas 👇\n\nContenido educativo, no es asesoría financiera.\n\n#shorts #ahorro #reto",
+ "etiquetas": [
+  "reto de ahorro",
+  "ahorrar dinero",
+  "ahorro",
+  "reto 7 dias",
+  "shorts",
+  "educacion financiera"
+ ],
+ "escenas": [
+  {
+   "set": "verde",
+   "lay": "panel",
+   "panel": [
+    "dias7"
+   ],
+   "texto": "Reto de ahorro: siete días. ¿Te atreves?"
+  },
+  {
+   "set": "cielo",
+   "lay": "panel",
+   "panel": [
+    "cuaderno",
+    [
+     [
+      "Día 1: una",
+      1
+     ],
+     [
+      "Día 2: dos",
+      1
+     ],
+     [
+      "Día 7: siete",
+      2
+     ]
+    ]
+   ],
+   "texto": "El día uno guardas una moneda. El día dos, dos. Y así hasta el siete."
+  },
+  {
+   "set": "rosa",
+   "lay": "panel",
+   "panel": [
+    "cuenta",
+    [
+     [
+      "En 7 días",
+      "28 monedas"
+     ],
+     [
+      "Comenta",
+      "ME APUNTO"
+     ]
+    ]
+   ],
+   "texto": "Juntas veintiocho monedas. Comenta: me apunto."
+  }
+ ]
+}

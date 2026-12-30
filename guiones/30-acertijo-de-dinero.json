@@ -1,0 +1,65 @@
+{
+ "id": "30-acertijo-de-dinero",
+ "publicar": "2027-01-09T19:00:00-05:00",
+ "motor": "papel",
+ "musica": 0.6,
+ "estilo": 0,
+ "tempo": 104,
+ "tono": 0,
+ "gancho": "¿CUÁNTO GANASTE?",
+ "miniatura": {
+  "texto": [
+   "¿CUÁNTO",
+   "GANASTE?"
+  ],
+  "set": "neon"
+ },
+ "titulo": "Acertijo de dinero: ¿cuánto ganaste en total?",
+ "descripcion": "Compras una bici a 60 y la vendes a 70. La compras otra vez a 80 y la vendes a 90.\n\n¿Cuánto ganaste en total? Escribe tu respuesta y cómo la sacaste 👇\n\n#shorts #acertijo #dinero",
+ "etiquetas": [
+  "acertijo",
+  "acertijo de dinero",
+  "reto mental",
+  "matematicas",
+  "dinero",
+  "shorts"
+ ],
+ "escenas": [
+  {
+   "set": "neon",
+   "lay": "panel",
+   "panel": [
+    "cambios",
+    2
+   ],
+   "texto": "Compras una bici a sesenta, y la vendes a setenta."
+  },
+  {
+   "set": "neon",
+   "lay": "panel",
+   "panel": [
+    "cambios",
+    4
+   ],
+   "texto": "La compras otra vez a ochenta, y la vendes a noventa."
+  },
+  {
+   "set": "mercado",
+   "lay": "panel",
+   "panel": [
+    "cuenta",
+    [
+     [
+      "¿Cuánto ganaste?",
+      "???"
+     ],
+     [
+      "Comenta",
+      "TU RESPUESTA"
+     ]
+    ]
+   ],
+   "texto": "¿Cuánto ganaste en total? Comenta tu respuesta."
+  }
+ ]
+}

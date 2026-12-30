@@ -134,27 +134,29 @@ Del 1 al 10 de enero: 2 al día (12:30 y 19:00), como prueba. El sábado 9 se de
 | 2026-12-31 19:00 | 06 | El truco para vender por WhatsApp con una web simple |
 | 2027-01-01 12:30 | 16 | Mente pobre vs. mente emprendedora con tu dinero |
 | 2027-01-01 19:00 | 07 | La IA escribe el código. Entonces, ¿qué hago yo? |
-| 2027-01-02 12:30 | 22 | “Ya te yapeé”: así te engañan con un pago falso |
+| 2027-01-02 12:30 | 22 | ¿Ves por qué este pago es falso? |
 | 2027-01-02 19:00 | 08 | Este video lo hice con IA, así fue (5 pasos) |
 | 2027-01-03 12:30 | 17 | Organiza tu dinero en 4 sobres (aunque ganes poco) |
 | 2027-01-03 19:00 | 09 | Le estás pidiendo mal a la IA (haz esto) |
-| 2027-01-04 12:30 | 23 | ¿Quieres programar y no sabes por dónde empezar? |
+| 2027-01-04 12:30 | 29 | Reto de ahorro: 7 días, 28 monedas. ¿Te apuntas? |
 | 2027-01-04 19:00 | 10 | Crea tu primera web con IA sin saber programar |
 | 2027-01-05 12:30 | 18 | Tienes S/ 1000 en la mano, pero ¿cuánto es tuyo? |
 | 2027-01-05 19:00 | 11 | Pon tu página web en internet gratis (3 pasos) |
-| 2027-01-06 12:30 | 24 | Vendes a S/ 10. ¿Cuánto ganas de verdad? |
+| 2027-01-06 12:30 | 24 | Vendes a 10 y gastas 6. ¿Ganas 4? No |
 | 2027-01-06 19:00 | 12 | Cómo poner anuncios en tu web con Adsterra |
-| 2027-01-07 12:30 | 25 | Cómo cobrar un fiado sin pelear (copia el mensaje) |
+| 2027-01-07 12:30 | 25 | Nunca cobres así una deuda (copia este mensaje) |
 | 2027-01-07 19:00 | 13 | ¿Cuánto paga una web con anuncios? La cuenta clara |
-| 2027-01-08 12:30 | 26 | Tu anuncio no vende por esto (arréglalo con IA) |
+| 2027-01-08 12:30 | 26 | Este anuncio no vende. ¿Qué le falta? |
 | 2027-01-08 19:00 | 14 | 3 errores que te dejan sin cobrar en Adsterra |
-| 2027-01-09 12:30 | 27 | Así te roban el WhatsApp (y cómo evitarlo hoy) |
-| 2027-01-09 19:00 | 19 | Antes de invertir, revisa estas 3 cosas |
+| 2027-01-09 12:30 | 27 | Si te piden este código, te roban el WhatsApp |
+| 2027-01-09 19:00 | 30 | Acertijo de dinero: ¿cuánto ganaste en total? |
 | 2027-01-10 12:30 | 28 | ¿Renunciar para emprender? Primero responde esto |
 | 2027-01-10 19:00 | 21 | Hice una app con IA para entender mi canal de YouTube |
+| 2027-01-11 12:30 | 23 | ¿Quieres programar y no sabes por dónde empezar? |
+| 2027-01-11 19:00 | 19 | Antes de invertir, revisa estas 3 cosas |
 
 Subidos a YouTube en su versión nueva: 02 0blvU8_g1AI, 03 CkVCvMqmGA4, 04 DomYTrSHf1I, 05 5YWIcQupDl0, 06 w-_FO0E18OE (27 dic).
 28 dic: 15 Q4rKJicXC90, 07 tvkBfRXEvGM, 08 Y9g_qPPx9Do, 09 Zx0KrFRKRa8, 10 6Y98BrxdscM.
 29 dic: 04 HfA69UQM6E8 y 06 8Gs4pI-K5L8 (corregidos; reemplazan a DomYTrSHf1I y w-_FO0E18OE, que quedan en privado sin fecha), 20 ygMohEBQAY4, 16 DrJqFNs57VM, 11 11pQ1G-lGt8.
 30 dic: 17 V-gG5lXvIUM, 12 aflhwKzm4po, 18 R4yil_4igvQ, 13 KJfcH5809uk, 14 oaz7Ujoh9Ug (los 12 y 13 viejos, sin fecha).
-Faltan: 2 ene: 22, 23, 24, 25, 19. 3 ene: 26, 27, 28, 21.
+Faltan: 2 ene: 22, 29, 24, 25, 26. 3 ene: 27, 30, 28, 21, 23. 4 ene: 19. (22, 24, 25, 26 y 27 van en versión corta; las largas están en guiones/no-usados.)
