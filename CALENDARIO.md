@@ -156,4 +156,5 @@ Del 1 al 10 de enero: 2 al día (12:30 y 19:00), como prueba. El sábado 9 se de
 Subidos a YouTube en su versión nueva: 02 0blvU8_g1AI, 03 CkVCvMqmGA4, 04 DomYTrSHf1I, 05 5YWIcQupDl0, 06 w-_FO0E18OE (27 dic).
 28 dic: 15 Q4rKJicXC90, 07 tvkBfRXEvGM, 08 Y9g_qPPx9Do, 09 Zx0KrFRKRa8, 10 6Y98BrxdscM.
 29 dic: 04 HfA69UQM6E8 y 06 8Gs4pI-K5L8 (corregidos; reemplazan a DomYTrSHf1I y w-_FO0E18OE, que quedan en privado sin fecha), 20 ygMohEBQAY4, 16 DrJqFNs57VM, 11 11pQ1G-lGt8.
-Faltan: 30 dic: 17, 12, 18, 13, 14. 2 ene: 22, 23, 24, 25, 19. 3 ene: 26, 27, 28, 21.
+30 dic: 17 V-gG5lXvIUM, 12 aflhwKzm4po, 18 R4yil_4igvQ, 13 KJfcH5809uk, 14 oaz7Ujoh9Ug (los 12 y 13 viejos, sin fecha).
+Faltan: 2 ene: 22, 23, 24, 25, 19. 3 ene: 26, 27, 28, 21.
