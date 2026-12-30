@@ -1,0 +1,77 @@
+{
+ "id": "25-nunca-cobres-asi-corto",
+ "publicar": "2027-01-07T12:30:00-05:00",
+ "motor": "papel",
+ "estilo": 3,
+ "tempo": 92,
+ "tono": 0,
+ "musica": 0.6,
+ "gancho": "NUNCA COBRES ASÍ",
+ "miniatura": {
+  "texto": [
+   "COBRA SIN",
+   "PELEAR"
+  ],
+  "set": "calle"
+ },
+ "titulo": "Nunca cobres así una deuda (copia este mensaje)",
+ "descripcion": "Copia y pega:\n\n“Hola, [nombre]. Quedaron S/ [monto] del [día]. ¿Me pagas hoy o el [día]?”\n\nMonto, fecha y dos opciones. Y desde hoy, todo fiado se anota.\n\n¿Tú fías o ya no? 👇\n\n#shorts #negocios #emprendimiento",
+ "etiquetas": [
+  "como cobrar una deuda",
+  "fiado",
+  "negocio",
+  "mensaje para cobrar",
+  "bodega",
+  "shorts",
+  "emprendimiento peru"
+ ],
+ "escenas": [
+  {
+   "set": "rojo",
+   "lay": "panel",
+   "panel": [
+    "compara",
+    0,
+    "Oye, ¿cuándo me pagas?",
+    "ASÍ NO"
+   ],
+   "texto": "Nunca cobres así: oye, ¿cuándo me pagas?"
+  },
+  {
+   "set": "rosa",
+   "lay": "movil",
+   "panel": [
+    "enlace",
+    [
+     [
+      "Quedaron 50 soles del sábado",
+      1
+     ],
+     [
+      "¿Hoy o el viernes?",
+      1
+     ],
+     [
+      "El viernes, fijo",
+      0
+     ]
+    ]
+   ],
+   "texto": "Mejor así: quedaron cincuenta soles del sábado. ¿Me pagas hoy, o el viernes?"
+  },
+  {
+   "set": "andes",
+   "lay": "panel",
+   "panel": [
+    "lista",
+    "LA FÓRMULA",
+    [
+     "El monto",
+     "La fecha",
+     "Dos opciones"
+    ]
+   ],
+   "texto": "Monto, fecha y dos opciones. ¿Quién te debe a ti?"
+  }
+ ]
+}

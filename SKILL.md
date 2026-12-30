@@ -69,3 +69,11 @@ YouTube no monetiza lo repetitivo o de plantilla. En cada tanda:
 - Fondos nuevos: `andes` y `mercado`. Paneles nuevos: `yapeo`, `movs`, `igual`, `codigo6`, `llave`, `reparte`, `capasweb`, `afiche`, `meses`, `cliente`.
 - Agrega dibujos propios del tema y cambia el orden de las escenas.
 - Si al renderizar sale `CHOQUE de clave`, dos dibujos distintos usan el mismo nombre: cámbialo antes de seguir. Revisa también fotogramas del MP4 final, no solo la hoja previa.
+
+## Lo que dicen los datos (30 dic 2026)
+
+- Los 15 shorts más vistos del canal (2023 a 2025) duran de 9 a 21 s y se ven en promedio entre el 90 y el 144 %. Los de 24 a 27 s de esta etapa: 42 a 70 %.
+- La hora no separa los buenos de los malos: esos 15 salieron a cualquier hora.
+- La gente se va entre el segundo 4 y el 10. El primer segundo debe traer el dibujo principal, no solo la cara.
+- El público es de México, Argentina y EE. UU.; Perú es una parte pequeña. Evita títulos que solo se entiendan en Perú.
+- Prueba en marcha (2 al 10 ene): cortos de 10 a 14 s (`-corto`, 3 escenas, el final engancha con el inicio) contra los de 22 a 25 s. Compara % visto y vistas.

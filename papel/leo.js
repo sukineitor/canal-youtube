@@ -5,7 +5,7 @@ const cabeza=()=>{const p=[];for(let i=0;i<30;i++){const a=i/30*2*PI,c=C(a),s=S(
 const rizo=(r,n)=>()=>[...Array(n*4)].map((_,i)=>{const a=i/(n*4)*2*PI,q=r*(1+.09*S(i*PI/2+.4));return[C(a)*q,S(a)*q]});
 function brazo(g,x,y,a,b,lado,manga,inv,h=1){en(g,x,y,1,a,()=>{en(g,0,150,1,b,()=>{en(g,0,150,1,0,()=>{H(g,'mano',mano,K.piel,0,20,{ex:-lado*h,z:.7})});H(g,'ante'+manga,()=>[[-37,-24],[37,-24],[33,140],[-33,140]],manga,0,0,{z:.7});H(g,'puno'+manga,rc(76,30,7),inv,0,132,{z:.3})});H(g,'braz'+manga,()=>[[-34,-34],[0,-48],[34,-34],[41,150],[20,178],[-20,178],[-41,150]],manga,0,0,{z:.9});H(g,'broche',ci(9),K.ama,0,146,{z:.3})})}
 export function leo(g,x,y,e,o={}){const {t=0,bi=[.35,.3],bd=[-.35,-.3],cab=0,boca=0,feliz=.7,ceja=0,mx=0,my=0,casco,mandil,partes=0,habla=0}=o;
- const cam=casco?K.azu:mandil?K.rojo:K.crema,inv=casco?'#2f62a8':mandil?'#c23e30':'#e6dac0',q=Math.floor(t*12),par=(Math.floor(t*12)%43<2)||(q%71<2),re=.012*S(t*2.6),P=partes;
+ const cam=casco?K.azu:mandil?K.rojo:K.crema,inv=casco?'#2f62a8':mandil?'#c23e30':'#e6dac0',q=Math.floor(t*12),par=((q+20)%43<2)||((q+20)%71<2),re=.012*S(t*2.6),P=partes;
  en(g,x,y,e,0,()=>{
   for(const l of[-1,1]){H(g,'zap',()=>[[-52,18],[-50,-14],[-14,-26],[34,-24],[44,18]],K.tinta,l*70+l*P*160,-16+P*60,{ex:-l,z:.8});H(g,'pier',()=>[[-46,-115],[46,-115],[38,110],[-38,110]],K.mar,l*64+l*P*120,-140,{z:.8,r:l*P*.3})}
   brazo(g,-150-P*150,-548-P*40,bi[0],bi[1],-1,cam,inv);if(!o.del)brazo(g,150+P*150,-548-P*40,bd[0],bd[1],1,cam,inv);

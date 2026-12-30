@@ -1,0 +1,59 @@
+{
+ "id": "27-codigo-whatsapp-corto",
+ "publicar": "2027-01-09T12:30:00-05:00",
+ "motor": "papel",
+ "estilo": 3,
+ "tempo": 98,
+ "tono": -3,
+ "musica": 0.6,
+ "gancho": "NO DES ESTE CÓDIGO",
+ "miniatura": {
+  "texto": [
+   "CUIDA TU",
+   "WHATSAPP"
+  ],
+  "set": "noche"
+ },
+ "titulo": "Si te piden este código, te roban el WhatsApp",
+ "descripcion": "Actívalo ahora:\nAjustes > Cuenta > Verificación en dos pasos > Activar.\n(En algunos iPhone: Tú > Cuenta.)\n\n• Nunca des el código de 6 números que te llega por mensaje.\n• Agrega tu correo por si olvidas el PIN.\n\n¿Ya lo tenías activado? 👇\n\n#shorts #whatsapp #seguridad",
+ "etiquetas": [
+  "proteger whatsapp",
+  "verificacion en dos pasos",
+  "hackear whatsapp como evitar",
+  "estafas whatsapp",
+  "vender por whatsapp",
+  "shorts"
+ ],
+ "escenas": [
+  {
+   "set": "rojo",
+   "lay": "movil",
+   "panel": [
+    "codigo6"
+   ],
+   "texto": "Si te piden este código, te quieren robar el WhatsApp."
+  },
+  {
+   "set": "cielo",
+   "lay": "panel",
+   "panel": [
+    "llave"
+   ],
+   "texto": "Es la llave de tu cuenta. No se lo des a nadie."
+  },
+  {
+   "set": "verde",
+   "lay": "panel",
+   "panel": [
+    "lista",
+    "PONLE CANDADO",
+    [
+     "Ajustes",
+     "Cuenta",
+     "Dos pasos"
+    ]
+   ],
+   "texto": "Y ponle candado: ajustes, cuenta, verificación en dos pasos."
+  }
+ ]
+}

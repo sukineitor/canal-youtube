@@ -1,0 +1,83 @@
+{
+ "id": "24-cuanto-ganas-corto",
+ "publicar": "2027-01-06T12:30:00-05:00",
+ "motor": "papel",
+ "estilo": 2,
+ "tempo": 100,
+ "tono": 3,
+ "musica": 0.6,
+ "gancho": "¿GANAS 4? NO",
+ "miniatura": {
+  "texto": [
+   "¿CUÁNTO",
+   "GANAS?"
+  ],
+  "set": "pollo"
+ },
+ "titulo": "Vendes a 10 y gastas 6. ¿Ganas 4? No",
+ "descripcion": "La cuenta (números de ejemplo):\nPrecio S/ 10\n− Comida S/ 6\n− Gas, bolsa y pasaje S/ 1.50\n= Te quedan S/ 2.50, y falta pagar tu tiempo.\n\nHaz la tuya. ¿Cuánto te queda por venta? 👇\n\n#shorts #negocios #emprendimiento",
+ "etiquetas": [
+  "como calcular ganancia",
+  "poner precios",
+  "negocio de comida",
+  "emprender",
+  "shorts",
+  "emprendimiento peru"
+ ],
+ "escenas": [
+  {
+   "set": "mercado",
+   "lay": "panel",
+   "panel": [
+    "reparte",
+    [
+     [
+      "Comida",
+      "− S/ 6"
+     ]
+    ],
+    "¿GANAS S/ 4?"
+   ],
+   "texto": "Vendes a diez, y gastas seis. ¿Ganas cuatro? No.",
+   "mandil": true
+  },
+  {
+   "set": "rojo",
+   "lay": "panel",
+   "panel": [
+    "reparte",
+    [
+     [
+      "Comida",
+      "− S/ 6"
+     ],
+     [
+      "Gas, bolsa, pasaje",
+      "− S/ 1.50"
+     ]
+    ]
+   ],
+   "texto": "Falta el gas, la bolsa y el pasaje: uno cincuenta.",
+   "mandil": true
+  },
+  {
+   "set": "verde",
+   "lay": "panel",
+   "panel": [
+    "cuenta",
+    [
+     [
+      "Te queda",
+      "S/ 2.50"
+     ],
+     [
+      "y todavía falta",
+      "TU TIEMPO"
+     ]
+    ]
+   ],
+   "texto": "Te quedan dos cincuenta. Y tu tiempo, ¿quién lo paga?",
+   "mandil": true
+  }
+ ]
+}

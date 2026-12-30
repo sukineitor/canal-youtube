@@ -1,0 +1,64 @@
+{
+ "id": "22-pago-falso-corto",
+ "publicar": "2027-01-02T12:30:00-05:00",
+ "motor": "papel",
+ "estilo": 2,
+ "tempo": 96,
+ "tono": 0,
+ "musica": 0.6,
+ "gancho": "ESTE PAGO ES FALSO",
+ "miniatura": {
+  "texto": [
+   "YAPEO",
+   "FALSO"
+  ],
+  "set": "mercado"
+ },
+ "titulo": "¿Ves por qué este pago es falso?",
+ "descripcion": "No mires su pantalla, mira la tuya:\n1. Abre TU app (Yape, Plin, banco o la que uses).\n2. Busca el pago en tus movimientos.\n3. Si no aparece, no entregues.\n\nMándale esto a alguien que vende 👇\n\n#shorts #negocios #estafas",
+ "etiquetas": [
+  "pago falso",
+  "captura falsa",
+  "yape falso",
+  "transferencia falsa",
+  "estafas",
+  "negocio",
+  "vender",
+  "shorts"
+ ],
+ "escenas": [
+  {
+   "set": "rojo",
+   "lay": "panel",
+   "panel": [
+    "yapeo"
+   ],
+   "texto": "Este pago es falso. ¿Ves por qué?",
+   "mandil": true
+  },
+  {
+   "set": "mercado",
+   "lay": "movil",
+   "panel": [
+    "movs"
+   ],
+   "texto": "No mires su pantalla. Abre la tuya, y busca el pago.",
+   "mandil": true
+  },
+  {
+   "set": "pollo",
+   "lay": "panel",
+   "panel": [
+    "lista",
+    "SIN PAGO, NO SALE",
+    [
+     "Mira TU pantalla",
+     "Busca el pago",
+     "Recién entrega"
+    ]
+   ],
+   "texto": "Si no aparece, no entregues nada. Aunque te enseñen esto.",
+   "mandil": true
+  }
+ ]
+}
