@@ -1,0 +1,73 @@
+{
+ "id": "34-la-billetera",
+ "publicar": "2027-01-07T19:00:00-05:00",
+ "motor": "papel",
+ "musica": 0.6,
+ "estilo": 2,
+ "tempo": 96,
+ "tono": 0,
+ "gancho": "NADIE TE VIO",
+ "miniatura": {
+  "texto": [
+   "¿QUÉ",
+   "HARÍAS?"
+  ],
+  "set": "noche"
+ },
+ "titulo": "Encuentras $500 y nadie te vio. ¿Qué haces?",
+ "descripcion": "Encuentras una billetera con 500 dólares. Está el nombre del dueño. Y tu alquiler vence mañana.\n\n1️⃣ La devuelves completa\n2️⃣ Te quedas 100 y devuelves el resto\n\nSé honesto: ¿1 o 2? 👇\n\n#shorts #dilema #dinero",
+ "etiquetas": [
+  "dilema",
+  "que harias",
+  "dilema moral",
+  "dinero",
+  "billetera",
+  "shorts"
+ ],
+ "escenas": [
+  {
+   "set": "calle",
+   "lay": "panel",
+   "panel": [
+    "billet"
+   ],
+   "texto": "Encuentras una billetera con quinientos dólares. Nadie te vio."
+  },
+  {
+   "set": "neon",
+   "lay": "panel",
+   "panel": [
+    "billet",
+    "nom"
+   ],
+   "texto": "Está el nombre del dueño. Pero tu alquiler vence mañana."
+  },
+  {
+   "set": "rojo",
+   "lay": "panel",
+   "panel": [
+    "billet",
+    "op"
+   ],
+   "texto": "Uno: la devuelves completa. Dos: te quedas cien, y devuelves el resto."
+  },
+  {
+   "set": "noche",
+   "lay": "panel",
+   "panel": [
+    "cuenta",
+    [
+     [
+      "Sé honesto",
+      "¿1 O 2?"
+     ],
+     [
+      "Comenta",
+      "TU NÚMERO"
+     ]
+    ]
+   ],
+   "texto": "Sé honesto. ¿Uno, o dos?"
+  }
+ ]
+}

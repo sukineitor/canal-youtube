@@ -77,3 +77,20 @@ YouTube no monetiza lo repetitivo o de plantilla. En cada tanda:
 - La gente se va entre el segundo 4 y el 10. El primer segundo debe traer el dibujo principal, no solo la cara.
 - El público es de México, Argentina y EE. UU.; Perú es una parte pequeña. Evita títulos que solo se entiendan en Perú.
 - Prueba en marcha (2 al 10 ene): cortos de 10 a 14 s (`-corto`, 3 escenas, el final engancha con el inicio) contra los de 22 a 25 s. Compara % visto y vistas.
+
+## Lo que hicieron canales parecidos (consultado el 30 dic 2026 con la API de YouTube)
+
+- 21 de 30 shorts nuevos en español de finanzas y acertijos, los más vistos de cada búsqueda, están entre 1.000 y 2.000 vistas. Leo tiene 1.108, 1.336 y 1.049: es lo normal al empezar, no un castigo.
+- Palo Finanzas: consejos y "cuánto gana un negocio" de septiembre a noviembre, 18 a 1.287 vistas. Desde el 6 de diciembre cuenta historias reales con giro ("Quemaba billetes porque salían más baratos que la leña"): la mayoría de 21.000 a 75.000 y una de 228.847. Desde el 23 de diciembre bajó otra vez a 1.000 a 4.000: el formato se gasta.
+- Acertijos | ¿Qué prefieres?: acertijos puros, 92 a 1.666. "Imagina que..." con dilema: 119.139, 91.501, 39.506 y 36.484, aunque muchos siguieron en 1.500 a 2.500.
+- Tomtim: "¿Un millón o...?" llegó a 142.934; repetido a diario cayó a 1.000 a 3.000.
+- Joan Explain: países latinos. 451.160 vistas y 2.154 comentarios en uno.
+- Esos ganadores duran de 40 a 75 s. O sea: ser corto NO es la clave por sí solo; lo es la historia, el giro o la pregunta que obliga a opinar.
+- Solo se ven los que funcionaron y no sabemos su retención: son pistas, no pruebas.
+
+Reglas que salen de aquí:
+1. Menos "3 consejos" y más historia real con giro, dilema de dinero y países. El dato siempre con fuente.
+2. Un formato no se repite más de 2 veces por semana.
+3. Título: hecho raro + incógnita, sin jerga de un solo país.
+4. Adsterra y "cómo hacer X", máximo 1 o 2 por semana.
+5. Compara tres grupos: cortos (9 a 12 s), historias y dilemas (17 a 35 s) y consejos (22 a 27 s).

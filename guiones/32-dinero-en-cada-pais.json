@@ -1,0 +1,128 @@
+{
+ "id": "32-dinero-en-cada-pais",
+ "publicar": "2027-01-05T12:30:00-05:00",
+ "motor": "papel",
+ "musica": 0.6,
+ "estilo": 1,
+ "tempo": 112,
+ "tono": 3,
+ "gancho": "¿ESTÁ TU PAÍS?",
+ "miniatura": {
+  "texto": [
+   "¿ESTÁ",
+   "TU PAÍS?"
+  ],
+  "set": "cielo"
+ },
+ "titulo": "Así le dicen al DINERO en cada país 🌎 ¿Está el tuyo?",
+ "descripcion": "México: lana\nArgentina: guita\nGuatemala, Honduras y El Salvador: pisto\nRepública Dominicana: cuartos\nVenezuela: reales\n\n¿Cómo le dicen en tu país? Escríbelo y sale en la parte 2 👇\n\nFuentes: Diccionario de americanismos (ASALE) y BBVA.\n\n#shorts #latinoamerica #dinero",
+ "etiquetas": [
+  "como se dice dinero",
+  "latinoamerica",
+  "paises latinos",
+  "palabras latinas",
+  "mexico",
+  "argentina",
+  "shorts"
+ ],
+ "escenas": [
+  {
+   "set": "cielo",
+   "lay": "panel",
+   "panel": [
+    "paisd",
+    [
+     [
+      "mx",
+      "México",
+      "LANA"
+     ],
+     [
+      "ar",
+      "Argentina",
+      "¿...?"
+     ]
+    ]
+   ],
+   "texto": "¿Cómo le dicen al dinero en tu país? En México, lana."
+  },
+  {
+   "set": "rosa",
+   "lay": "panel",
+   "panel": [
+    "paisd",
+    [
+     [
+      "ar",
+      "Argentina",
+      "GUITA"
+     ]
+    ]
+   ],
+   "texto": "En Argentina, guita."
+  },
+  {
+   "set": "andes",
+   "lay": "panel",
+   "panel": [
+    "paisd",
+    [
+     [
+      "gt",
+      "Guatemala",
+      "PISTO"
+     ],
+     [
+      "hn",
+      "Honduras",
+      "PISTO"
+     ],
+     [
+      "sv",
+      "El Salvador",
+      "PISTO"
+     ]
+    ]
+   ],
+   "texto": "En Guatemala, Honduras y El Salvador, pisto."
+  },
+  {
+   "set": "verde",
+   "lay": "panel",
+   "panel": [
+    "paisd",
+    [
+     [
+      "rd",
+      "Rep. Dominicana",
+      "CUARTOS"
+     ],
+     [
+      "ve",
+      "Venezuela",
+      "REALES"
+     ]
+    ]
+   ],
+   "texto": "En República Dominicana, cuartos. Y en Venezuela, reales."
+  },
+  {
+   "set": "mercado",
+   "lay": "panel",
+   "panel": [
+    "cuenta",
+    [
+     [
+      "¿Y en tu país?",
+      "???"
+     ],
+     [
+      "Escríbelo",
+      "PARTE 2"
+     ]
+    ]
+   ],
+   "texto": "¿Falta el tuyo? Escríbelo, y sale en la parte dos."
+  }
+ ]
+}

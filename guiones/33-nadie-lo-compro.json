@@ -1,0 +1,92 @@
+{
+ "id": "33-nadie-lo-compro",
+ "publicar": "2027-01-03T19:00:00-05:00",
+ "motor": "papel",
+ "musica": 0.6,
+ "estilo": 0,
+ "tempo": 100,
+ "tono": 2,
+ "gancho": "NADIE LO COMPRÓ",
+ "miniatura": {
+  "texto": [
+   "NADIE LO",
+   "COMPRÓ"
+  ],
+  "set": "rojo"
+ },
+ "titulo": "Querían vender papel tapiz… y crearon otra cosa sin querer",
+ "descripcion": "En 1957, Alfred Fielding y Marc Chavannes pegaron dos cortinas de ducha. Quisieron venderlas como papel tapiz y también las probaron en invernaderos. No funcionó.\n\nHasta que IBM necesitó proteger sus computadoras en el envío.\n\nEl producto era bueno. Buscaban al cliente equivocado.\n\n¿A quién le vendes tú? 👇\n\nFuente: Smithsonian Magazine.\n\n#shorts #historia #emprendimiento",
+ "etiquetas": [
+  "historia de negocios",
+  "plastico de burbujas",
+  "inventos por accidente",
+  "curiosidades",
+  "emprender",
+  "shorts"
+ ],
+ "escenas": [
+  {
+   "set": "rojo",
+   "lay": "panel",
+   "panel": [
+    "burbu",
+    "tapiz"
+   ],
+   "texto": "Querían vender papel tapiz, y nadie lo compró."
+  },
+  {
+   "set": "neon",
+   "lay": "panel",
+   "panel": [
+    "burbu",
+    "crea"
+   ],
+   "texto": "Mil novecientos cincuenta y siete. Dos inventores pegan dos cortinas de ducha, y quedan burbujas de aire."
+  },
+  {
+   "set": "andes",
+   "lay": "panel",
+   "panel": [
+    "burbu",
+    "falla"
+   ],
+   "texto": "Lo ofrecen como papel tapiz. Fracaso. Lo prueban en invernaderos. Tampoco."
+  },
+  {
+   "set": "noche",
+   "lay": "panel",
+   "panel": [
+    "burbu",
+    "compu"
+   ],
+   "texto": "Hasta que una marca de computadoras tuvo un problema: enviarlas sin que se rompan."
+  },
+  {
+   "set": "verde",
+   "lay": "panel",
+   "panel": [
+    "burbu",
+    "fin"
+   ],
+   "texto": "¡Eso era! Acababan de crear el plástico de burbujas."
+  },
+  {
+   "set": "mercado",
+   "lay": "panel",
+   "panel": [
+    "cuenta",
+    [
+     [
+      "El producto",
+      "ERA BUENO"
+     ],
+     [
+      "El cliente",
+      "ERA OTRO"
+     ]
+    ]
+   ],
+   "texto": "El producto era bueno. El cliente era otro. ¿Y tú, a quién le vendes?"
+  }
+ ]
+}

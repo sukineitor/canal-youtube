@@ -1,0 +1,60 @@
+{
+ "id": "31-anio-nuevo-una-meta",
+ "publicar": "2027-01-01T12:30:00-05:00",
+ "motor": "papel",
+ "musica": 0.6,
+ "estilo": 3,
+ "tempo": 116,
+ "tono": 4,
+ "gancho": "YA ES 2027",
+ "miniatura": {
+  "texto": [
+   "2027:",
+   "UNA META"
+  ],
+  "set": "noche"
+ },
+ "titulo": "Ya es 2027: no te pongas 10 metas, elige UNA",
+ "descripcion": "¡Feliz año nuevo! 🎉\n\n1. Elige una sola meta.\n2. Ponle una fecha.\n3. Escribe el primer paso, algo que puedas hacer hoy.\n\n¿Cuál es tu meta de 2027? Déjala aquí abajo y vuelve a leerla en diciembre 👇\n\n#shorts #añonuevo #metas2027",
+ "etiquetas": [
+  "año nuevo 2027",
+  "metas 2027",
+  "propositos de año nuevo",
+  "feliz año nuevo",
+  "motivacion",
+  "shorts"
+ ],
+ "escenas": [
+  {
+   "set": "noche",
+   "lay": "panel",
+   "panel": [
+    "anio"
+   ],
+   "texto": "¡Ya es dos mil veintisiete! Pero no te pongas diez metas."
+  },
+  {
+   "set": "rosa",
+   "lay": "panel",
+   "panel": [
+    "unameta",
+    "ELIGE UNA"
+   ],
+   "texto": "Elige una sola. La que más te importe."
+  },
+  {
+   "set": "verde",
+   "lay": "panel",
+   "panel": [
+    "lista",
+    "HAZLA REAL",
+    [
+     "Ponle fecha",
+     "Un primer paso",
+     "Empieza hoy"
+    ]
+   ],
+   "texto": "Ponle fecha, y da el primer paso hoy. ¿Cuál es la tuya?"
+  }
+ ]
+}
