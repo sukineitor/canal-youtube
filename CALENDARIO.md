@@ -163,5 +163,6 @@ Subidos a YouTube en su versión nueva: 02 0blvU8_g1AI, 03 CkVCvMqmGA4, 04 DomYT
 28 dic: 15 Q4rKJicXC90, 07 tvkBfRXEvGM, 08 Y9g_qPPx9Do, 09 Zx0KrFRKRa8, 10 6Y98BrxdscM.
 29 dic: 04 HfA69UQM6E8 y 06 8Gs4pI-K5L8 (corregidos; reemplazan a DomYTrSHf1I y w-_FO0E18OE, que quedan en privado sin fecha), 20 ygMohEBQAY4, 16 DrJqFNs57VM, 11 11pQ1G-lGt8.
 30 dic: 17 V-gG5lXvIUM, 12 aflhwKzm4po, 18 R4yil_4igvQ, 13 KJfcH5809uk, 14 oaz7Ujoh9Ug (los 12 y 13 viejos, sin fecha).
-Faltan: 1 ene: 31, 22, 33, 29, 32. 2 ene: 24, 34, 25, 26, 27. 3 ene: 30, 28, 21, 23, 19.
-Los 16, 09, 18 y 13 ya están subidos con su fecha antigua: se mueven a la de la tabla cuando el nuevo que ocupa su hueco esté listo.
+1 ene 2027: 31 CtjNtBoMrAo, 22 rqVp9HlekOw, 33 achOQ8XNmvo, 29 Hh3aOPY0v6A, 32 x87KzM_F-tM. Movidos a la fecha de la tabla: 16, 09 y 18.
+Faltan: 2 ene: 24, 34, 25, 26, 27. 3 ene: 30, 28, 21, 23, 19.
+El 13 sigue con su fecha antigua: se mueve al 14 ene 19:00 cuando el 34 esté listo.
